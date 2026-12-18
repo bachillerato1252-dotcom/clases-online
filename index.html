@@ -43,7 +43,8 @@ a.les:hover,a.les:focus-visible{border-color:var(--ink);outline:none}
 <script>
 {
 const LESSONS = [
-  ["17 декабря", "dasha-17-12/", "La familia y las relaciones", "Даша · времена прошедшего, subjuntivo, устная часть, перевод, pluscuamperfecto"]
+  ["17 декабря", "dasha-17-12/", "La familia y las relaciones", "Даша · времена прошедшего, subjuntivo, устная часть, перевод, pluscuamperfecto"],
+  ["Вова", "vova-familia/", "La familia y las relaciones", "времена прошедшего, subjuntivo, интервью, перевод, письмо 37"]
 ];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 document.getElementById("list").innerHTML = LESSONS.map(([d, h, t, s]) => `<a class="les" href="${esc(h)}"><span class="d">${esc(d)}</span><span><span class="t" lang="es">${esc(t)}</span><br><span class="s">${esc(s)}</span></span><span class="go">Открыть →</span></a>`).join("");

@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вова — урок онлайн: La familia</title>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Inter:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--card:light-dark(#f6f6f4,#1b1e22);--ink:light-dark(#16181c,#eceae6);--mute:light-dark(#55585e,#a7a9ad);--line:light-dark(#d6d6d2,#34373d);--acc:light-dark(#1f4fbf,#8fb0ff);--ok:light-dark(#1f4fbf,#8fb0ff);--bad:light-dark(#b8480c,#ffa66b);--warn:light-dark(#8a6a00,#e8c45c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,Inter,sans-serif;line-height:1.1;margin:0}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;padding:8px 16px;border-radius:10px;border:2px solid var(--ink);background:var(--bg);font-weight:600}
+button.pri{background:var(--acc);border-color:var(--acc);color:light-dark(#fff,#0d1320)}
+button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-bottom:2px solid var(--ink);background:var(--bg);position:sticky;top:0;z-index:5}
+.hw{max-width:1100px;margin:0 auto;padding:14px 20px 0}
+.ht{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 20px}
+.ht h1{font-size:clamp(26px,4vw,40px);font-weight:800}
+.ht p{margin:4px 0 0;color:var(--mute)}
+.total{font-family:Rubik;font-size:18px;font-weight:700;white-space:nowrap}
+nav{display:flex;gap:4px;overflow-x:auto;margin-top:12px;scrollbar-width:thin}
+nav a{flex:none;text-decoration:none;color:var(--ink);padding:10px 14px;border:2px solid transparent;border-bottom:none;border-radius:10px 10px 0 0;font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center;gap:6px}
+nav a[aria-current=page]{border-color:var(--ink);background:var(--card)}
+nav a .n{font-family:Rubik;font-weight:800}
+</style>
+<header>
+<div class="hw">
+<div class="ht">
+<div><h1>La familia y las relaciones</h1><p>Урок · Вова · грамматика 19–30 · интервью · перевод · мини-тест</p></div>
+<div class="total" id="total">Счёт урока: 0 / 68</div>
+</div>
+<nav id="nav" aria-label="Разделы урока"></nav>
+</div>
+</header>
+
+<style>
+main{max-width:1100px;margin:0 auto;padding:24px 20px 60px}
+section.v{display:none;flex-direction:column;gap:20px}
+section.v.on{display:flex}
+.sh{display:flex;gap:14px;align-items:center}
+.num{flex:none;width:52px;height:52px;border:3px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-family:Rubik;font-weight:800;font-size:20px}
+.sh h2{font-size:clamp(24px,3.4vw,34px);font-weight:800}
+.sh p{margin:4px 0 0;color:var(--mute)}
+.card{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px 18px}
+.card h3{font-size:19px;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px}
+.tip{border:2px solid var(--ink);border-radius:12px;padding:12px 14px;background:var(--bg)}
+.tip b{font-family:Rubik;font-size:17px;display:block;margin-bottom:2px}
+.tip i{color:var(--mute)}
+.note{color:var(--mute);font-size:15px}
+.ex{display:flex;flex-direction:column}
+.row{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:6px 12px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--line)}
+.row .i{font-family:Rubik;font-weight:700;color:var(--mute)}
+.row .s{line-height:1.9}
+.row .w{font-family:Rubik;font-weight:700;letter-spacing:.5px;font-size:14px;border:2px solid var(--ink);border-radius:8px;padding:2px 8px}
+.row input{width:min(190px,100%);font-size:16px;padding:4px 8px;border:none;border-bottom:2px solid var(--ink);background:var(--bg);border-radius:6px 6px 0 0}
+.row input.ok{border-bottom-color:var(--ok);background:light-dark(#e8eefc,#1c2740)}
+.row input.bad{border-bottom-color:var(--bad);background:light-dark(#fbeee6,#3a2418)}
+.row input.al{border-bottom-color:var(--warn);background:light-dark(#fbf4dc,#332b12)}
+.fb{grid-column:2/4;font-size:14px;display:none}
+.fb.on{display:block}
+.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}.fb.al{color:var(--warn)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.sc{font-family:Rubik;font-weight:700;font-size:18px}
+@media(max-width:600px){.row{grid-template-columns:26px minmax(0,1fr)}.row .w{grid-column:2;justify-self:start}.fb{grid-column:2}}
+</style>
+<main id="main">
+
+<section class="v" id="dz-check">
+<div class="sh"><div class="num">1</div><div><h2>Разбор домашнего задания</h2><p>Ошибки — сразу в тетрадь ошибок</p></div></div>
+<div class="card">
+<h3>А · Тренажёр, Тема 1 «Семья, отношения, конфликты»</h3>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr))">
+<label class="tip">Грамматика<br><input data-k="t1g" style="width:70px;font-size:18px;border:none;border-bottom:2px solid var(--ink);background:none"> / 6</label>
+<label class="tip">Словообразование<br><input data-k="t1s" style="width:70px;font-size:18px;border:none;border-bottom:2px solid var(--ink);background:none"> / 6</label>
+<label class="tip">Лексика<br><input data-k="t1l" style="width:110px;font-size:18px;border:none;border-bottom:2px solid var(--ink);background:none"></label>
+</div>
+<p class="note" style="margin:14px 0 6px">Ошибки из тренажёра: номер задания → мой ответ → правильно → правило</p>
+<div id="errs"></div>
+<div class="bar"><button id="adderr">+ Добавить ошибку</button></div>
+</div>
+<div class="card">
+<h3>Б · Эссе и письмо</h3>
+<div id="chk" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:8px"></div>
+</div>
+</section>
+
+<style>
+.cb{display:flex;gap:10px;align-items:center;min-height:44px;padding:6px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg)}
+.cb input{width:22px;height:22px;accent-color:var(--acc);flex:none}
+.erow{display:grid;grid-template-columns:70px repeat(3,minmax(0,1fr));gap:8px;margin-bottom:8px}
+.erow input{font-size:16px;padding:8px;border:2px solid var(--line);border-radius:8px;background:var(--bg)}
+@media(max-width:600px){.erow{grid-template-columns:1fr 1fr}}
+textarea{width:100%;font-size:16px;padding:10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);resize:vertical;min-height:48px}
+</style>
+
+<section class="v" id="tiempos">
+<div class="sh"><div class="num">2</div><div><h2>Indefinido, imperfecto, pluscuamperfecto</h2><p>Фон, событие или «ещё раньше»? <i lang="es">Mientras</i> + imperfecto … indefinido: <i lang="es">Los hermanos jugaban cuando la chica pasó.</i></p></div></div>
+<div class="grid">
+<div class="tip"><b>Imperfecto = фон</b>описание, привычка, процесс<br><i lang="es">era, estaba, jugaban, vivíamos</i><br>Маркеры: <i lang="es">siempre, todos los días, mientras, de niño</i></div>
+<div class="tip"><b>Indefinido = событие</b>случилось один раз, цепочка<br><i lang="es">nació, se enamoró, se casaron, duró</i><br>Маркеры: <i lang="es">ayer, un día, de pronto, al final</i></div>
+<div class="tip"><b>Pluscuamperfecto = раньше</b>до другого действия в прошлом<br><i lang="es">había llegado / hecho</i><br>Маркеры: <i lang="es">ya, antes, unos días antes, nunca antes</i></div>
+</div>
+<div class="card"><h3>Практика · «Cómo se conocieron mis abuelos» · формат ЕГЭ 19–24</h3><p class="note" style="margin:0 0 6px">Преобразуй слово справа. Найди маркер времени — он подсказывает ответ.</p><div class="ex" data-ex="t"></div></div>
+<div class="card"><h3>Устно: как познакомились твои родители или бабушка с дедушкой</h3><p class="note" style="margin:0 0 8px">6–8 фраз: фон (imperfecto) + событие (indefinido) + «ещё раньше» (pluscuamperfecto). Можно записать план:</p><textarea lang="es" data-k="nino" rows="4"></textarea><label class="cb" style="margin-top:8px"><input type="checkbox" data-k="nino_ok"> Рассказал устно</label></div>
+</section>
+
+<section class="v" id="subjuntivo">
+<div class="sh"><div class="num">3</div><div><h2>Subjuntivo и условные предложения</h2><p>После триггеров — subjuntivo. Но <i lang="es">sé que, creo que, es verdad que</i> → indicativo!</p></div></div>
+<div class="grid" id="trig" style="grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr))"></div>
+<div class="card"><h3>А · Presente de subjuntivo или indicativo?</h3><div class="ex" data-ex="s"></div></div>
+<div class="grid">
+<div class="tip"><b>I · реально</b><i lang="es">Si + presente → futuro</i><br><span lang="es">Si me pide perdón, lo perdonaré.</span></div>
+<div class="tip"><b>II · сейчас нереально</b><i lang="es">Si + imperf. subj. → condicional</i><br><span lang="es">Si tuviera tiempo, la llamaría.</span></div>
+<div class="tip"><b>III · в прошлом</b><i lang="es">Si + pluscuamp. subj. → cond. comp.</i><br><span lang="es">Si hubiera llamado, no habríamos discutido.</span></div>
+</div>
+<div class="card"><h3>Б · Условные предложения</h3><div class="ex" data-ex="c"></div></div>
+</section>
+
+<style>
+.tms{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.tm{flex:1 1 300px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;border:2px solid var(--ink);border-radius:12px;padding:10px 12px;background:var(--bg)}
+.tm .tl{font-weight:600;flex:1 1 100%}
+.tm .tc{font-family:Rubik;font-weight:800;font-size:40px;font-variant-numeric:tabular-nums;line-height:1}
+.tv{display:grid;grid-template-columns:34px minmax(0,1fr) minmax(0,1fr);gap:4px 12px;padding:6px 0;border-bottom:1px dashed var(--line);align-items:baseline}
+.tv .o{color:var(--ok);font-weight:600}.tv .x{color:var(--bad);font-weight:600}.tv .a{color:var(--warn);font-weight:600}.tv .e{color:var(--mute)}
+.tm .tc.low{color:var(--bad)}
+.tm .tbar{flex:1 1 80px}
+.rd{font-size:19px;line-height:1.7;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:14px 20px}
+.rd h4{font-family:Rubik;font-size:22px;margin:0 0 6px;text-align:center}
+.rd p{margin:0 0 8px}
+.fon .fr{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:12px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.ph2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px;margin-bottom:12px}
+.ph2 figure{margin:0;border:2px solid var(--ink);border-radius:12px;overflow:hidden;background:#FBFAF7}
+.ph2 figcaption{padding:4px 10px;font-weight:600;font-size:14px;background:var(--bg);border-top:2px solid var(--ink)}
+.alg{margin:0;padding:0;list-style:none;counter-reset:a;display:flex;flex-direction:column}
+.alg li{counter-increment:a;display:grid;grid-template-columns:34px 130px minmax(0,1fr);gap:10px;padding:7px 0;border-bottom:1px dashed var(--line);align-items:baseline}
+.alg li::before{content:counter(a);font-family:Rubik;font-weight:800;color:var(--mute)}
+@media(max-width:600px){.alg li{grid-template-columns:26px minmax(0,1fr)}.alg li i{grid-column:2}.fon .fr{grid-template-columns:1fr}}
+</style>
+<section class="v" id="oral">
+<div class="sh"><div class="num">4</div><div><h2>Интервью: устная часть, задание 3</h2><p>2–3 полные фразы, 40 секунд на вопрос. Используй subjuntivo и условные!</p></div></div>
+<div class="card"><h3>Фразы-помощники</h3><div class="chips"><span class="chip" lang="es">Desde mi punto de vista…</span><span class="chip" lang="es">Por un lado…, por otro lado…</span><span class="chip" lang="es">Sin embargo…</span><span class="chip" lang="es">Además…</span><span class="chip" lang="es">Es importante que…</span></div></div>
+<div class="card"><h3 lang="es">1. ¿Cuántas personas hay en tu familia y con quién te llevas mejor?</h3><div class="tms"><div class="tm" data-sec="40"><span class="tl">Ответ · 2–3 полные фразы</span><span class="tc">0:40</span><div class="tbar"><div></div></div><button class="pri tgo">Старт</button><button class="trs">Сброс</button></div></div><label class="cb" style="margin-top:8px"><input type="checkbox" data-k="iv0"> Ответил полностью, уложился в 40 секунд</label></div><div class="card"><h3 lang="es">2. ¿Qué tareas domésticas haces en casa?</h3><div class="tms"><div class="tm" data-sec="40"><span class="tl">Ответ · 2–3 полные фразы</span><span class="tc">0:40</span><div class="tbar"><div></div></div><button class="pri tgo">Старт</button><button class="trs">Сброс</button></div></div><label class="cb" style="margin-top:8px"><input type="checkbox" data-k="iv1"> Ответил полностью, уложился в 40 секунд</label></div><div class="card"><h3 lang="es">3. ¿Por qué discuten a veces los padres y los hijos adolescentes?</h3><div class="tms"><div class="tm" data-sec="40"><span class="tl">Ответ · 2–3 полные фразы</span><span class="tc">0:40</span><div class="tbar"><div></div></div><button class="pri tgo">Старт</button><button class="trs">Сброс</button></div></div><label class="cb" style="margin-top:8px"><input type="checkbox" data-k="iv2"> Ответил полностью, уложился в 40 секунд</label></div><div class="card"><h3 lang="es">4. ¿Qué haces para hacer las paces después de una discusión?</h3><div class="tms"><div class="tm" data-sec="40"><span class="tl">Ответ · 2–3 полные фразы</span><span class="tc">0:40</span><div class="tbar"><div></div></div><button class="pri tgo">Старт</button><button class="trs">Сброс</button></div></div><label class="cb" style="margin-top:8px"><input type="checkbox" data-k="iv3"> Ответил полностью, уложился в 40 секунд</label></div><div class="card"><h3 lang="es">5. ¿Es mejor vivir con los padres o independizarse pronto? ¿Por qué?</h3><div class="tms"><div class="tm" data-sec="40"><span class="tl">Ответ · 2–3 полные фразы</span><span class="tc">0:40</span><div class="tbar"><div></div></div><button class="pri tgo">Старт</button><button class="trs">Сброс</button></div></div><label class="cb" style="margin-top:8px"><input type="checkbox" data-k="iv4"> Ответил полностью, уложился в 40 секунд</label></div>
+<div class="card"><h3>Одна ошибка, которую исправлю в следующий раз</h3><textarea lang="es" data-k="ivw" rows="2"></textarea></div>
+</section>
+
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:2px solid var(--line);border-radius:999px;padding:4px 12px;background:var(--bg);font-size:15px}
+.tr{display:grid;grid-template-columns:34px minmax(0,1fr);gap:6px 12px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.tr .i{font-family:Rubik;font-weight:700;color:var(--mute);padding-top:2px}
+.tr .ru{font-weight:600}
+.tr .k{display:none;border-left:4px solid var(--acc);padding:6px 10px;background:var(--bg);border-radius:0 8px 8px 0}
+.tr .k.on{display:block}
+.tr button{min-height:36px;padding:4px 12px;font-size:14px;justify-self:start}
+</style>
+<section class="v" id="traduccion">
+<div class="sh"><div class="num">5</div><div><h2>Перевод: мини-рассказ «Ссора с братом»</h2><p>Все времена: indicativo, subjuntivo, Si…, косвенная речь</p></div></div>
+<div class="card"><h3>Лексика темы</h3><div class="chips" id="lex"></div></div>
+<div class="card"><h3>Переведи по предложению</h3><p class="note" style="margin:0">Сначала напиши свой вариант, потом открой ключ и сравни.</p><div id="trs"></div>
+<div class="bar"><button id="allk">Показать все ключи</button></div></div>
+<div class="card"><h3>Пересказ от лица мамы</h3><p class="note" style="margin:0 0 8px">Начни: <i lang="es">Hace un mes mis hijos se pelearon porque…</i> · всё в косвенной речи</p><textarea lang="es" data-k="mama" rows="5"></textarea></div>
+</section>
+
+<section class="v" id="palabras">
+<div class="sh"><div class="num">6</div><div><h2>Словообразование · формат 25–30</h2><p>Сначала определи часть речи пропуска: существительное, прилагательное или наречие?</p></div></div>
+<div class="grid" id="suf" style="grid-template-columns:repeat(auto-fit,minmax(min(130px,100%),1fr))"></div>
+<div class="card"><h3>Слова темы</h3><div class="ex" data-ex="w"></div></div>
+</section>
+
+<style>
+.timer{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.clock{font-family:Rubik;font-weight:800;font-size:clamp(44px,8vw,72px);font-variant-numeric:tabular-nums;line-height:1}
+.clock.low{color:var(--bad)}
+.tbar{flex:1 1 200px;height:12px;border:2px solid var(--ink);border-radius:8px;overflow:hidden}
+.tbar div{height:100%;background:var(--acc);width:100%}
+</style>
+<section class="v" id="test">
+<div class="sh"><div class="num">7</div><div><h2>Мини-тест в формате ЕГЭ</h2><p>12 минут, без подсказок. Потом сравни с результатом тренажёра.</p></div></div>
+<div class="card timer"><div class="clock" id="clk">12:00</div><div class="tbar"><div id="tb"></div></div><button class="pri" id="tgo">Старт</button><button id="trs0">Сброс</button></div>
+<div class="card"><h3>Gramática · «Mi familia»</h3><div class="ex" data-ex="g"></div></div>
+<div class="card"><h3>Formación de palabras</h3><div class="ex" data-ex="f"></div></div>
+</section>
+
+<section class="v" id="tarea">
+<div class="sh"><div class="num">ДЗ</div><div><h2>Домашнее задание</h2><p>Отмечай сделанное — отметки сохраняются на этом компьютере</p></div></div>
+<div class="card">
+<h3>1 · Тренажёр «ЕГЭ испанский: лексика», Тема 2 «Внешность и характер»</h3>
+<p style="margin:0 0 10px"><i lang="es">El aspecto físico y el carácter.</i> Сначала лексика и карточки, потом «Модель экзамена».<br><a href="https://bachillerato1252-dotcom.github.io/ege-espanol/" style="color:var(--acc);font-weight:600">bachillerato1252-dotcom.github.io/ege-espanol</a></p>
+<label class="cb"><input type="checkbox" data-k="hw1"> Сделано · результат: <input data-k="hw1r" style="width:100px;border:none;border-bottom:2px solid var(--ink);background:none;font-size:16px"></label>
+</div>
+<div class="card">
+<h3>2 · Задание 37 · электронное письмо</h3>
+<p style="margin:0 0 8px">100–140 слов · ответь на 3 вопроса · задай 3 вопроса о брате Пабло · используй слова темы.</p>
+<div lang="es" class="tip" style="margin-bottom:10px"><b>De: pablo.ruiz@correo.es · Asunto: ¡Gran reunión familiar!</b>…Este fin de semana toda mi familia se reunió en casa de mis abuelos para celebrar sus bodas de oro. ¡Éramos más de veinte personas! ¿Con qué frecuencia os reunís con vuestros parientes? ¿Con quién de tu familia tienes más en común? ¿Qué haces cuando no estás de acuerdo con tus padres?<br>Por cierto, mi hermano mayor acaba de independizarse y se ha ido a vivir a Barcelona…</div>
+<textarea lang="es" data-k="carta" rows="10" aria-label="Письмо Пабло"></textarea>
+<p class="note" style="margin:6px 0 0">Слов: <b id="cw">0</b> · нужно 100–140</p>
+<label class="cb" style="margin-top:8px"><input type="checkbox" data-k="hw2"> Письмо готово</label>
+</div>
+</section>
+
+<section class="v" id="uchitel">
+<div class="sh"><div class="num" aria-hidden="true">✓</div><div><h2>Ответы ученицы — онлайн</h2><p id="tstat">Жду ответов… Вкладка видна только вам.</p></div></div>
+<div id="tview" style="display:flex;flex-direction:column;gap:16px"></div>
+</section>
+
+</main>
+
+<style>
+footer{max-width:1100px;margin:0 auto;padding:0 20px 90px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;color:var(--mute);font-size:14px}
+</style>
+<footer><span><b id="sync">Подключаюсь…</b> Ответы сохраняются в этом браузере. Буквы со знаками: á é í ó ú ñ ü ¿ ¡ — можно копировать с кнопок под заданием.</span><button id="reset">Очистить все ответы</button></footer>
+<style>
+.send{position:fixed;right:16px;bottom:16px;z-index:6;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.send .pri{box-shadow:0 4px 14px rgba(0,0,0,.18)}
+#sendbox{display:none;width:min(420px,calc(100vw - 32px));background:var(--bg);border:2px solid var(--ink);border-radius:14px;padding:14px;flex-direction:column;gap:10px;box-shadow:0 8px 28px rgba(0,0,0,.2)}
+#sendbox.on{display:flex}
+#sendbox textarea{min-height:160px;font-size:13px}
+#sendbox .lk{display:flex;flex-wrap:wrap;gap:8px}
+#sendbox a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:2px solid var(--ink);border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600}
+</style>
+<div class="send">
+<div id="sendbox" role="dialog" aria-label="Отправить ответы учителю">
+<b style="font-family:Rubik;font-size:18px">Отправить ответы учителю</b>
+<span class="note" id="sendmsg">Ответы скопированы. Открой мессенджер и вставь их в чат с учителем.</span>
+<textarea id="sendtxt" readonly aria-label="Текст с ответами"></textarea>
+<div class="lk"><button class="pri" id="copy2">Скопировать ещё раз</button><a id="tg" href="#">Telegram</a><a id="wa" href="#">WhatsApp</a><button id="sendx">Закрыть</button></div>
+</div>
+<button class="pri" id="sendbtn">Скопировать ответы</button>
+</div>
+
+<script>
+{
+const D = {
+ t: [
+  ["Mi abuelo Pedro ___ en un pueblo de Galicia en 1950.","NACER",["nació"]],
+  ["De niño, ___ con sus padres y sus seis hermanos en una casa pequeña.","VIVIR",["vivía"]],
+  ["Todos los días los hermanos ___ al fútbol en la plaza.","JUGAR",["jugaban"]],
+  ["Un día, mientras ___ por la plaza, vio a una chica muy guapa.","PASEAR",["paseaba"]],
+  ["La chica ___ de Madrid unos días antes para visitar a sus tíos.","LLEGAR",["había llegado"]],
+  ["Mi abuelo se ___ de ella enseguida.","ENAMORAR",["enamoró"]],
+  ["Cuando por fin la invitó al cine, ella ya ___ las maletas para volver a casa.","HACER",["había hecho"]],
+  ["Durante dos años, los dos ___ cartas todas las semanas.","ESCRIBIRSE",["se escribían","se escribieron"]],
+  ["En 1972 por fin ___ en la iglesia del pueblo.","CASARSE",["se casaron"]],
+  ["La boda ___ tres días, como era costumbre entonces.","DURAR",["duró"]],
+  ["Mi abuela me contó que nunca antes ___ tan feliz.","ESTAR",["había estado"]],
+  ["Mientras la abuela ___ la historia, el abuelo sonreía.","CONTAR",["contaba"]]
+ ],
+ s: [
+  ["Mis padres quieren que yo ___ más con las tareas domésticas.","AYUDAR",["ayude"]],
+  ["Es importante que los hermanos ___ el uno en el otro.","CONFIAR",["confíen"]],
+  ["Cuando mi hermano ___ de la universidad, haremos una fiesta.","VOLVER",["vuelva"]],
+  ["Te llamo para que ___ las paces (nosotros).","HACER",["hagamos"]],
+  ["No creo que mi abuela ___ enfadada conmigo.","ESTAR",["esté"]],
+  ["Ojalá mis primos ___ a vernos en Navidad.","VENIR",["vengan"]],
+  ["Me alegra que tú y tu hermana ___ tan bien.","LLEVARSE",["os llevéis"]],
+  ["Antes de que ___ (vosotros), escuchad al otro.","DISCUTIR",["discutáis"]],
+  ["Sé que mi madre siempre me ___ .","APOYAR",["apoya"],"indicativo: после sé que"],
+  ["Creo que mi hermano ___ razón.","TENER",["tiene"],"indicativo: после creo que"]
+ ],
+ c: [
+  ["Si mi hermano me ___ perdón, lo perdonaré.","PEDIR",["pide"]],
+  ["Si tuviera más tiempo, ___ más tiempo con mis abuelos.","PASAR",["pasaría"]],
+  ["Si mis padres me ___ más, no discutiríamos tanto.","ESCUCHAR",["escucharan","escuchasen"]],
+  ["Si no hubieras gritado, no nos ___ .","PELEARSE",["habríamos peleado","hubiéramos peleado"]],
+  ["Si ___ solo, echaría de menos a mi familia.","VIVIR",["viviera","viviese"]],
+  ["Si te ___ en su lugar ayer, lo habrías entendido.","PONER",["hubieras puesto","hubieses puesto"]]
+ ],
+ w: [
+  ["La ___ entre hermanos no siempre es fácil.","CONVIVIR",["convivencia"]],
+  ["Para mí la ___ es lo más importante en una familia.","CONFIAR",["confianza"]],
+  ["Su ___ con Ana empezó en el colegio.","AMIGO",["amistad"]],
+  ["Fue un simple ___ , nadie tenía la culpa.","ENTENDER",["malentendido"]],
+  ["Mi abuela es una persona muy ___ y nunca grita.","CARIÑO",["cariñosa"]],
+  ["Hay ___ entre padres e hijos sobre el uso del móvil.","ACUERDO",["desacuerdo","desacuerdos"]],
+  ["Mis padres me escucharon ___ .","PACIENTE",["pacientemente"]],
+  ["El ___ de un hermano mayor es muy importante.","APOYAR",["apoyo"]]
+ ],
+ g: [
+  ["Mis abuelos se ___ en 1975.","CONOCER",["conocieron"]],
+  ["Cuando yo era pequeño, ___ con ellos todos los veranos.","PASAR",["pasaba"]],
+  ["Antes de mudarnos, mis padres ya ___ una casa nueva.","COMPRAR",["habían comprado"]],
+  ["Es necesario que mi hermano ___ más paciencia.","TENER",["tenga"]],
+  ["El próximo año mi hermana ___ de casa.","INDEPENDIZARSE",["se independizará","va a independizarse","se va a independizar"]],
+  ["¿Has llamado a la abuela? — Sí, ___ he llamado esta mañana.","ELLA",["la"]]
+ ],
+ f: [
+  ["Las ___ entre generaciones son normales.","DIFERENTE",["diferencias"]],
+  ["Vivimos en una familia ___ .","NÚMERO",["numerosa"]],
+  ["El ___ mutuo es la base de la familia.","RESPETAR",["respeto"]],
+  ["Mi tía trabaja como ___ en un hospital.","INVESTIGAR",["investigadora"]],
+  ["Hay que hablar ___ de los problemas.","ABIERTO",["abiertamente"]],
+  ["La ___ de los jóvenes llega cada vez más tarde.","INDEPENDIENTE",["independencia"]]
+ ]
+};
+const START = {t:1,s:1,c:11,w:1,g:9,f:15};
+const TR = [
+ ["Мы с братом всегда хорошо ладили, хотя у нас не так уж много общего.","Mi hermano y yo siempre nos llevábamos bien, aunque no tenemos mucho en común. (También: siempre nos hemos llevado bien.)"],
+ ["Но месяц назад мы поссорились из-за домашних обязанностей.","Pero hace un mes nos peleamos por las tareas domésticas."],
+ ["Он сказал, что я никогда не мою посуду.","Él dijo que yo nunca fregaba los platos."],
+ ["Мне было обидно, что он свалил всю вину на меня.","Me molestó que me echara toda la culpa a mí."],
+ ["Мы не разговаривали целую неделю, и родители очень волновались.","No nos hablamos durante una semana entera, y nuestros padres estaban muy preocupados."],
+ ["Мама попросила нас поставить себя на место друг друга.","Mamá nos pidió que nos pusiéramos en el lugar del otro."],
+ ["Я понял, что это было недоразумение: брат думал, что я не хочу ему помогать.","Entendí que había sido un malentendido: mi hermano pensaba que yo no quería ayudarle."],
+ ["Если бы мы поговорили раньше, мы бы не поссорились.","Si hubiéramos hablado antes, no nos habríamos peleado."],
+ ["В итоге я первым попросил прощения.","Al final, fui el primero en pedir perdón."],
+ ["Мы помирились и договорились, как делить обязанности.","Hicimos las paces y llegamos a un acuerdo para repartir las tareas."],
+ ["Теперь мы проводим больше времени вместе.","Ahora pasamos más tiempo juntos."],
+ ["В этом году брат уехал учиться в другой город, и я очень по нему скучаю.","Este año mi hermano se ha ido a estudiar a otra ciudad y lo echo mucho de menos."],
+ ["Мы поддерживаем связь каждый день.","Mantenemos el contacto todos los días."],
+ ["Когда он приедет на каникулы, мы пойдём в кино.","Cuando venga de vacaciones, iremos al cine."],
+ ["Мама надеется, что мы больше никогда не будем ссориться.","Mamá espera que nunca más nos peleemos."],
+ ["Если бы у меня не было брата, мне было бы очень скучно.","Si no tuviera hermano, me aburriría mucho."]
+];
+const LEX = ["llevarse bien con — ладить с","tener mucho en común — иметь много общего","pelearse con — поссориться с","las tareas domésticas — домашние дела","echar la culpa a — свалить вину на","ponerse en el lugar del otro — поставить себя на место другого","el malentendido — недоразумение","pedir perdón — просить прощения","hacer las paces — помириться","llegar a un acuerdo — договориться","pasar tiempo juntos — проводить время вместе","echar de menos — скучать по","mantener el contacto — поддерживать связь"];
+const TRIG = [["Желание, просьба","querer que, pedir que"],["Оценка","es importante que, es necesario que"],["Чувства","me alegra que, me molesta que"],["Цель","para que"],["Будущее","cuando, antes de que, hasta que"],["Сомнение","no creo que, dudo que"],["Пожелание","ojalá"],["Ловушка: indicativo","sé que, creo que, es verdad que"]];
+const SUF = [["-encia","convivencia"],["-anza","confianza"],["-dad / -tad","amistad"],["-miento","sentimiento"],["-oso / -osa","cariñosa"],["-dor / -dora","investigadora"],["-mente","tranquilamente"],["des- · mal-","desacuerdo"]];
+const CHK = ["Без фраз из образца","Объём в норме","Пометки исправлены","Есть связки"];
+const TABS = [["dz-check","1","Разбор ДЗ"],["tiempos","2","Indefinido"],["subjuntivo","3","Subjuntivo"],["oral","4","Интервью"],["traduccion","5","Перевод"],["palabras","6","Словообразование"],["test","7","Мини-тест"],["tarea","ДЗ","Домашнее задание"]];
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let store = {};
+try { store = JSON.parse(localStorage.getItem("vova-familia") || "{}"); } catch (e) { store = {}; }
+const save = () => { try { localStorage.setItem("vova-familia", JSON.stringify(store)); } catch (e) {} };
+
+const nav = document.getElementById("nav");
+nav.innerHTML = TABS.map(([id, n, t]) => `<a href="#${id}"><span class="n">${n}</span> ${t}</a>`).join("");
+function route() {
+  const id = (location.hash || "#dz-check").slice(1);
+  const ok = TABS.some(t => t[0] === id) ? id : "dz-check";
+  document.querySelectorAll("section.v").forEach(s => s.classList.toggle("on", s.id === ok));
+  nav.querySelectorAll("a").forEach(a => a.toggleAttribute("aria-current", a.getAttribute("href") === "#" + ok));
+  if (ok !== "dz-check" || location.hash) window.scrollTo(0, 0);
+}
+nav.querySelectorAll("a").forEach(a => a.setAttribute("aria-current", ""));
+window.addEventListener("hashchange", route);
+
+document.getElementById("trig").innerHTML = TRIG.map(([h, e]) => `<div class="tip"><b>${h}</b><i lang="es">${e}</i></div>`).join("");
+document.getElementById("suf").innerHTML = SUF.map(([h, e]) => `<div class="tip"><b>${h}</b><i lang="es">${e}</i></div>`).join("");
+document.getElementById("lex").innerHTML = LEX.map(x => `<span class="chip" lang="es">${x}</span>`).join("");
+document.getElementById("chk").innerHTML = CHK.map((c, i) => `<label class="cb"><input type="checkbox" data-k="chk${i}"> ${c}</label>`).join("");
+
+const ACC = ["á","é","í","ó","ú","ñ","ü"];
+document.querySelectorAll("[data-ex]").forEach(box => {
+  const key = box.dataset.ex, st = START[key];
+  box.innerHTML = D[key].map(([s, w], i) => {
+    const id = key + i;
+    const parts = s.split("___");
+    return `<div class="row"><span class="i">${st + i}</span><span class="s" lang="es">${esc(parts[0])}<input id="${id}" data-k="${id}" autocomplete="off" spellcheck="false" aria-label="Задание ${st + i}, слово ${w}">${esc(parts[1] || "")}</span><span class="w">${w}</span><div class="fb" id="fb-${id}"></div></div>`;
+  }).join("") + `<div class="bar"><button class="pri" data-check="${key}">Проверить</button><button data-key="${key}">Ключ</button><span class="sc" id="sc-${key}"></span><span class="chips" style="margin-left:auto">${ACC.map(a => `<button class="ins" style="min-height:40px;padding:4px 12px" data-a="${a}">${a}</button>`).join("")}</span></div>`;
+});
+
+let last = null;
+document.addEventListener("focusin", e => { if (e.target.matches(".row input")) last = e.target; });
+document.addEventListener("mousedown", e => { if (e.target.closest(".ins")) e.preventDefault(); });
+
+const norm = s => s.toLowerCase().replace(/[«»"“”.,;:!¡?¿—–-]/g, " ").replace(/\s+/g, " ").trim();
+const bare = s => norm(s).normalize("NFD").replace(/[̀-ͯ]/g, "");
+const res = {};
+function check(key) {
+  let n = 0;
+  D[key].forEach(([s, w, ans, hint], i) => {
+    const inp = document.getElementById(key + i), fb = document.getElementById("fb-" + key + i);
+    const v = norm(inp.value);
+    inp.classList.remove("ok", "bad", "al"); fb.className = "fb on";
+    if (!v) { fb.className = "fb on bad"; fb.textContent = "Пусто"; inp.classList.add("bad"); return; }
+    if (ans.some(a => norm(a) === v)) { n++; inp.classList.add("ok"); fb.classList.add("ok"); fb.textContent = "✓ Верно" + (hint ? " — " + hint : ""); }
+    else if (ans.some(a => bare(a) === bare(v))) { inp.classList.add("al"); fb.classList.add("al"); fb.textContent = "Почти: проверь ударение"; }
+    else if (ans.some(a => bare(a) !== bare(v) && bare(a).endsWith(" " + bare(v)))) { inp.classList.add("al"); fb.classList.add("al"); fb.textContent = "Почти: не хватает местоимения (me, te, se…)"; }
+    else { inp.classList.add("bad"); fb.classList.add("bad"); fb.textContent = "✗ Подумай ещё: какое время или форма нужны?"; }
+  });
+  res[key] = n;
+  document.getElementById("sc-" + key).textContent = `${n} / ${D[key].length}`;
+  total();
+}
+function showKey(key) {
+  D[key].forEach(([s, w, ans, hint], i) => {
+    const fb = document.getElementById("fb-" + key + i);
+    fb.className = "fb on ok"; fb.textContent = "Ключ: " + ans.join(" / ") + (hint ? " — " + hint : "");
+  });
+}
+function total() {
+  const sum = Object.values(res).reduce((a, b) => a + b, 0);
+  document.getElementById("total").textContent = `Счёт урока: ${sum} / ${Object.values(D).reduce((a, b) => a + b.length, 0)}`;
+}
+document.addEventListener("click", e => {
+  const c = e.target.closest("[data-check]"); if (c) check(c.dataset.check);
+  const k = e.target.closest("[data-key]"); if (k) showKey(k.dataset.key);
+  const a = e.target.closest(".ins");
+  if (a && last) {
+    const p = last.selectionStart ?? last.value.length;
+    last.value = last.value.slice(0, p) + a.dataset.a + last.value.slice(last.selectionEnd ?? p);
+    last.focus(); last.setSelectionRange(p + 1, p + 1);
+    store[last.dataset.k] = last.value; save();
+  }
+  const t = e.target.closest("[data-tk]");
+  if (t) { const box = document.getElementById("k" + t.dataset.tk); const on = box.classList.toggle("on"); t.textContent = on ? "Скрыть ключ" : "Ключ"; }
+});
+
+document.getElementById("trs").innerHTML = TR.map(([ru, es], i) => `<div class="tr"><span class="i">${i + 1}</span><div style="display:flex;flex-direction:column;gap:6px"><span class="ru">${esc(ru)}</span><textarea lang="es" rows="2" data-k="tr${i}" aria-label="Перевод предложения ${i + 1}"></textarea><button data-tk="${i}">Ключ</button><div class="k" id="k${i}" lang="es">${esc(es)}</div></div></div>`).join("");
+let allOn = false;
+document.getElementById("allk").addEventListener("click", e => {
+  allOn = !allOn;
+  TR.forEach((_, i) => { document.getElementById("k" + i).classList.toggle("on", allOn); document.querySelector(`[data-tk="${i}"]`).textContent = allOn ? "Скрыть ключ" : "Ключ"; });
+  e.target.textContent = allOn ? "Скрыть все ключи" : "Показать все ключи";
+});
+
+const errs = document.getElementById("errs");
+function addErr(i) {
+  const d = document.createElement("div"); d.className = "erow";
+  d.innerHTML = ["№", "Мой ответ", "Правильно", "Правило"].map((p, j) => `<input placeholder="${p}" aria-label="${p}" data-k="e${i}_${j}" ${j ? 'lang="es"' : ""}>`).join("");
+  errs.appendChild(d);
+  d.querySelectorAll("input").forEach(bind);
+}
+function bind(el) {
+  const k = el.dataset.k; if (!k) return;
+  if (el.type === "checkbox") { el.checked = !!store[k]; el.addEventListener("change", () => { store[k] = el.checked; save(); }); }
+  else { if (store[k] != null) el.value = store[k]; el.addEventListener("input", () => { store[k] = el.value; save(); }); }
+}
+let ne = Math.max(3, store.ne || 3);
+for (let i = 0; i < ne; i++) addErr(i);
+document.getElementById("adderr").addEventListener("click", () => { addErr(ne); ne++; store.ne = ne; save(); });
+document.querySelectorAll("[data-k]").forEach(el => { if (!el.closest(".erow")) bind(el); });
+
+document.getElementById("reset").addEventListener("click", e => {
+  const b = e.target;
+  if (b.dataset.sure) { store = {}; save(); location.reload(); }
+  else { b.dataset.sure = "1"; b.textContent = "Точно очистить? Нажми ещё раз"; setTimeout(() => { delete b.dataset.sure; b.textContent = "Очистить все ответы"; }, 4000); }
+});
+
+const T = 720; let left = T, run = null;
+const clk = document.getElementById("clk"), tb = document.getElementById("tb"), go = document.getElementById("tgo");
+const draw = () => { const m = Math.floor(left / 60), s = left % 60; clk.textContent = left > 0 ? `${m}:${String(s).padStart(2, "0")}` : "¡Tiempo!"; clk.classList.toggle("low", left <= 60); tb.style.width = (left / T * 100) + "%"; };
+go.addEventListener("click", () => {
+  if (run) { clearInterval(run); run = null; go.textContent = "Продолжить"; return; }
+  go.textContent = "Пауза";
+  run = setInterval(() => { left = Math.max(0, left - 1); draw(); if (!left) { clearInterval(run); run = null; go.textContent = "Старт"; check("g"); check("f"); } }, 1000);
+});
+document.getElementById("trs0").addEventListener("click", () => { clearInterval(run); run = null; left = T; go.textContent = "Старт"; draw(); });
+
+document.querySelectorAll(".tm").forEach(box => {
+  const T = +box.dataset.sec; let left = T, run = null;
+  const c = box.querySelector(".tc"), bar = box.querySelector(".tbar div"), g = box.querySelector(".tgo");
+  const show = () => { const m = Math.floor(left / 60), s = left % 60; c.textContent = left > 0 ? `${m}:${String(s).padStart(2, "0")}` : "¡Tiempo!"; c.classList.toggle("low", left <= 30); bar.style.width = (left / T * 100) + "%"; };
+  g.addEventListener("click", () => {
+    if (run) { clearInterval(run); run = null; g.textContent = "Продолжить"; return; }
+    if (!left) left = T;
+    g.textContent = "Пауза";
+    run = setInterval(() => { left = Math.max(0, left - 1); show(); if (!left) { clearInterval(run); run = null; g.textContent = "Заново"; } }, 1000);
+  });
+  box.querySelector(".trs").addEventListener("click", () => { clearInterval(run); run = null; left = T; g.textContent = "Старт"; show(); });
+  show();
+});
+const cw = document.getElementById("cw"), ca = document.querySelector('[data-k="carta"]');
+const cnt = () => { const n = ca.value.trim() ? ca.value.trim().split(/\s+/).length : 0; cw.textContent = n; };
+ca.addEventListener("input", cnt);
+draw(); total(); route(); cnt();
+
+
+/* ---- копировать ответы для мессенджера ---- */
+function report() {
+  const st = store, L = [];
+  const v = k => (st[k] || "").trim();
+  L.push("Вова · урок La familia · ответы", "");
+  L.push(`1. Тренажёр, тема 1: грамматика ${v("t1g") || "—"}/6, словообразование ${v("t1s") || "—"}/6, лексика ${v("t1l") || "—"}`);
+  for (let i = 0; i < (st.ne || 3); i++) { const r = [0,1,2,3].map(j => v(`e${i}_${j}`)); if (r.some(Boolean)) L.push(`   ошибка № ${r[0]}: ${r[1]} → ${r[2]} (${r[3]})`); }
+  L.push("   Письмо и эссе: " + CHK.map((c, i) => (st["chk" + i] ? "✓ " : "☐ ") + c).join("; "));
+  const names = {t:"2. Indefinido",s:"3А. Subjuntivo",c:"3Б. Условные",w:"6. Словообразование",g:"7. Тест: грамматика",f:"7. Тест: словообразование"};
+  ["t","s","c","oral","w","g","f"].forEach(key => {
+    if (key === "oral") {
+      L.push("", "4. Интервью: " + [0,1,2,3,4].filter(i => st["iv" + i]).length + "/5 вопросов" + (v("ivw") ? ", исправлю: " + v("ivw") : ""));
+      return;
+    }
+    let ok = 0; const rows = D[key].map((row, i) => { const a = v(key + i); const m = mark(key, i, a); if (m[0] === "o") ok++; return `   ${START[key] + i}) ${a || "—"}${a ? " " + ({o:"✓",a:"≈ ударение",x:"✗"})[m[0]] : ""}`; });
+    L.push("", `${names[key]}: ${ok}/${D[key].length}`, ...rows);
+    if (key === "t") L.push("   Рассказ о знакомстве: " + (st.nino_ok ? "✓ устно" : "☐") + (v("nino") ? " · план: " + v("nino") : ""));
+  });
+  const tr = TR.map((_, i) => v("tr" + i) ? `   ${i + 1}) ${v("tr" + i)}` : "").filter(Boolean);
+  if (tr.length || v("mama")) { L.push("", "5. Перевод", ...tr); if (v("mama")) L.push("   Пересказ от лица мамы: " + v("mama")); }
+  L.push("", `ДЗ: тренажёр, тема 2 ${st.hw1 ? "✓" : "☐"} ${v("hw1r")} · письмо 37 ${st.hw2 ? "✓" : "☐"}`);
+  if (v("carta")) L.push("", "Письмо Пабло (" + v("carta").split(/\s+/).length + " слов):", v("carta"));
+  return L.join("\n");
+}
+const sendbox = document.getElementById("sendbox"), sendtxt = document.getElementById("sendtxt"), sendmsg = document.getElementById("sendmsg");
+async function doCopy() {
+  const t = sendtxt.value;
+  try { await navigator.clipboard.writeText(t); sendmsg.textContent = "Ответы скопированы ✓ Открой мессенджер и вставь их в чат с учителем (Ctrl+V)."; }
+  catch (e) { sendtxt.focus(); sendtxt.select(); sendmsg.textContent = "Текст выделен — нажми Ctrl+C, потом вставь в чат с учителем."; }
+}
+document.getElementById("sendbtn").addEventListener("click", () => {
+  const t = report(); sendtxt.value = t; sendbox.classList.add("on");
+  const short = t.length > 1800 ? t.slice(0, 1800) + "\n…(полный текст — вставь из буфера)" : t;
+  document.getElementById("tg").href = "https://t.me/share/url?url=" + encodeURIComponent(" ") + "&text=" + encodeURIComponent(short);
+  document.getElementById("wa").href = "https://wa.me/?text=" + encodeURIComponent(short);
+  doCopy();
+});
+document.getElementById("copy2").addEventListener("click", doCopy);
+document.getElementById("sendx").addEventListener("click", () => sendbox.classList.remove("on"));
+
+/* ---- онлайн: ответы ученицы видит учитель ---- */
+let isT = false, db = null, room = null, timer = null, lastSeen = 0;
+const sync = document.getElementById("sync");
+const payload = () => ({ s: store, r: res, t: Date.now() });
+function push() {
+  if (isT) return;
+  clearTimeout(timer);
+  timer = setTimeout(async () => {
+    const p = payload();
+    try { room && room.presence({ role: "student", p }); } catch (e) {}
+    if (db) {
+      try { await db.doc("answers/student").set(p); sync.textContent = "Учитель видит ответы ✓"; }
+      catch (e) { sync.textContent = room ? "Ответы идут учителю, пока страница открыта." : "Ответы сохраняются только на этом компьютере."; }
+    } else if (room) sync.textContent = "Ответы идут учителю, пока страница открыта.";
+  }, 700);
+}
+document.addEventListener("input", e => { if (e.target.dataset && e.target.dataset.k) push(); });
+document.addEventListener("change", e => { if (e.target.dataset && e.target.dataset.k) push(); });
+document.addEventListener("click", e => { if (e.target.closest("[data-check],.ins,#adderr")) push(); });
+
+const KEYS = {t:"2 · Indefinido",s:"3 · Subjuntivo А",c:"3 · Условные Б",w:"6 · Словообразование",g:"7 · Тест: грамматика",f:"7 · Тест: словообразование"};
+function mark(key, i, v) {
+  const ans = D[key][i][2]; v = norm(v || "");
+  if (!v) return ["e", "—"];
+  if (ans.some(a => norm(a) === v)) return ["o", "✓"];
+  if (ans.some(a => bare(a) === bare(v))) return ["a", "≈ ударение"];
+  return ["x", "✗ " + ans[0]];
+}
+function txt(t, el = "div", cls = "") { const d = document.createElement(el); if (cls) d.className = cls; d.textContent = t; return d; }
+function renderT(p) {
+  if (!p || !p.s) return;
+  if (p.t && p.t < lastSeen) return;
+  lastSeen = p.t || Date.now();
+  const st = p.s, box = document.getElementById("tview");
+  document.getElementById("tstat").textContent = "Обновлено: " + new Date(lastSeen).toLocaleTimeString("ru-RU");
+  box.replaceChildren();
+  const card = h => { const c = document.createElement("div"); c.className = "card"; c.appendChild(txt(h, "h3")); box.appendChild(c); return c; };
+  const c0 = card("1 · Разбор ДЗ");
+  c0.appendChild(txt(`Тренажёр, тема 1: грамматика ${st.t1g || "—"} / 6 · словообразование ${st.t1s || "—"} / 6 · лексика ${st.t1l || "—"}`));
+  for (let i = 0; i < (st.ne || 3); i++) { const r = [0,1,2,3].map(j => st[`e${i}_${j}`] || ""); if (r.some(Boolean)) c0.appendChild(txt(`№ ${r[0]}: ${r[1]} → ${r[2]} (${r[3]})`, "div", "note")); }
+  c0.appendChild(txt("Чек-лист письма и эссе: " + CHK.map((c, i) => (st["chk" + i] ? "✓ " : "☐ ") + c).join(" · "), "div", "note"));
+  ["t","s","c","oral","w","g","f"].forEach(key => {
+    if (key === "oral") {
+      const c = card("4 · Интервью");
+      c.appendChild(txt("Вопросы: " + [0,1,2,3,4].map(i => st["iv" + i] ? "✓" : "☐").join(" ") + (st.ivw ? " · исправлю: " + st.ivw : "")));
+      return;
+    }
+    const c = card(`${KEYS[key]} · ${p.r && p.r[key] != null ? p.r[key] + " / " + D[key].length + " (проверено)" : "ещё не проверяла"}`);
+    D[key].forEach((row, i) => {
+      const v = st[key + i] || "", [cl, m] = mark(key, i, v), r = document.createElement("div"); r.className = "tv";
+      r.appendChild(txt(String(START[key] + i), "span", "e")); r.appendChild(txt(v || "—", "span")); r.appendChild(txt(m, "span", cl));
+      c.appendChild(r);
+    });
+    if (key === "t" && st.nino) c.appendChild(txt("План рассказа: " + st.nino, "p"));
+  });
+  const ct = card("5 · Перевод");
+  TR.forEach(([ru, es], i) => { if (!st["tr" + i]) return; const r = document.createElement("div"); r.className = "tv"; r.appendChild(txt(String(i + 1), "span", "e")); r.appendChild(txt(st["tr" + i], "span")); r.appendChild(txt(es, "span", "e")); ct.appendChild(r); });
+  if (st.mama) ct.appendChild(txt("Пересказ от лица мамы: " + st.mama, "p"));
+  card("ДЗ").appendChild(txt(`Тренажёр, тема 2: ${st.hw1 ? "✓" : "☐"} ${st.hw1r || ""} · Письмо: ${st.hw2 ? "✓" : "☐"}`)); if (st.carta) box.lastChild.appendChild(txt(st.carta, "p"));
+}
+(async () => {
+  const user = window.claude ? await claude.use("user") : null;
+  isT = (await user?.isOwner()) ?? false;
+  db = window.claude ? await claude.use("db") : null;
+  room = window.claude ? await claude.use("room") : null;
+  if (isT) {
+    sync.textContent = "Вы учитель: ответы ученицы — во вкладке «Ответы».";
+    const a = document.createElement("a"); a.href = "#uchitel"; a.innerHTML = '<span class="n">✓</span> Ответы ученицы'; nav.appendChild(a);
+    TABS.push(["uchitel", "", ""]); route();
+    if (db) db.doc("answers/student").onSnapshot(sn => { if (sn.exists) renderT(sn.data()); }, () => {});
+    if (room) room.onPeers(peers => { (peers || []).forEach(pr => { const ps = pr.presence || pr.state || pr; if (ps && ps.role === "student") renderT(ps.p); }); });
+  } else {
+    sync.textContent = db || room ? "Онлайн: ответы видит учитель." : "Ответы сохраняются только на этом компьютере.";
+    push();
+  }
+})();
+}
+</script>
+</body>
+</html>
