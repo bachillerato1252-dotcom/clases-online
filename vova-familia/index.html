@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Вова — урок онлайн: La familia</title>
+<title>Вова — урок онлайн, 18 декабря</title>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Inter:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--card:light-dark(#f6f6f4,#1b1e22);--ink:light-dark(#16181c,#eceae6);--mute:light-dark(#55585e,#a7a9ad);--line:light-dark(#d6d6d2,#34373d);--acc:light-dark(#1f4fbf,#8fb0ff);--ok:light-dark(#1f4fbf,#8fb0ff);--bad:light-dark(#b8480c,#ffa66b);--warn:light-dark(#8a6a00,#e8c45c)}
@@ -35,7 +35,7 @@ nav a .n{font-family:Rubik;font-weight:800}
 <header>
 <div class="hw">
 <div class="ht">
-<div><h1>La familia y las relaciones</h1><p>Урок · Вова · грамматика 19–30 · устная часть · перевод · мини-тест</p></div>
+<div><h1>La familia y las relaciones</h1><p>Урок 18 декабря · Вова · грамматика 19–30 · устная часть · перевод · мини-тест</p></div>
 <div class="total" id="total">Счёт урока: 0 / 68</div>
 </div>
 <nav id="nav" aria-label="Разделы урока"></nav>
@@ -545,7 +545,7 @@ draw(); total(); route(); cnt();
 function report() {
   const st = store, L = [];
   const v = k => (st[k] || "").trim();
-  L.push("Вова · урок La familia · ответы", "");
+  L.push("Вова · урок 18 декабря · ответы", "");
   L.push(`1. Тренажёр, тема 1: грамматика ${v("t1g") || "—"}/6, словообразование ${v("t1s") || "—"}/6, лексика ${v("t1l") || "—"}`);
   for (let i = 0; i < (st.ne || 3); i++) { const r = [0,1,2,3].map(j => v(`e${i}_${j}`)); if (r.some(Boolean)) L.push(`   ошибка № ${r[0]}: ${r[1]} → ${r[2]} (${r[3]})`); }
   L.push("   Письмо и эссе: " + CHK.map((c, i) => (st["chk" + i] ? "✓ " : "☐ ") + c).join("; "));
