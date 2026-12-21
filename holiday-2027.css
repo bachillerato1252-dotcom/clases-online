@@ -1,0 +1,73 @@
+/* Temporary New Year theme for Clases Online, 2026–2027.
+   All visual changes are scoped to .ny2027 and expire in the companion script. */
+html.ny2027 body {
+  background-image:
+    radial-gradient(circle at 8% 12%, light-dark(#fff, #374637) 0 2px, transparent 2.5px),
+    radial-gradient(circle at 74% 69%, light-dark(#fff, #344235) 0 1.5px, transparent 2px),
+    linear-gradient(135deg, light-dark(#edf5eb,#18251f), transparent 56%);
+  background-size: 113px 113px, 151px 151px, 100% 100%;
+  background-attachment: fixed;
+}
+html.ny2027 .ny2027-banner {
+  position: relative; overflow: hidden; isolation: isolate;
+  display: flex; align-items: center; justify-content: center;
+  font-family: Rubik, Inter, system-ui, sans-serif;
+  color: #fff9e9; background: #193f32;
+  background-image: linear-gradient(115deg,#153f32,#255640 58%,#183f32);
+  border: 1px solid #bca264; font-weight: 700;
+}
+html.ny2027 .ny2027-banner:before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background:
+    radial-gradient(circle at 14px 14px, #f8c56d 0 2px, transparent 2.75px) 0 0/61px 48px,
+    radial-gradient(circle at 37px 28px, #f9f0cf 0 1.5px, transparent 2px) 0 0/77px 61px;
+  opacity: .48; pointer-events: none;
+}
+html.ny2027 .ny2027-banner .ny2027-copy { position: relative; z-index: 1; text-align:center; }
+html.ny2027 .ny2027-banner .ny2027-star { color:#f5cf7a; padding: 0 .58em; font-weight: 500; }
+html.ny2027 .ny2027-home {
+  min-height: 122px; margin: 0 0 26px; padding: 24px 12px;
+  border-radius: 17px; box-shadow: 0 7px 20px #16382a22;
+}
+html.ny2027 .ny2027-home .ny2027-copy { font-size: clamp(22px,4vw,36px); line-height:1.15; }
+html.ny2027 .ny2027-home .ny2027-ornaments {
+  position: absolute; top: -1px; bottom: 0; width: 140px; pointer-events:none; z-index:0;
+}
+html.ny2027 .ny2027-home .ny2027-ornaments.left{left:6px}
+html.ny2027 .ny2027-home .ny2027-ornaments.right{right:6px; transform:scaleX(-1)}
+html.ny2027 .ny2027-ball {
+  position: absolute; top: var(--top); left: var(--left);
+  width: var(--size); height: var(--size); border-radius:50%;
+  background: radial-gradient(circle at 32% 26%,#fff5cf90 0,transparent 32%),linear-gradient(145deg,var(--light),var(--dark));
+  box-shadow: inset 0 0 0 1px #ffefc750, 1px 5px 8px #081d2855;
+}
+html.ny2027 .ny2027-ball:before {
+  content:""; position:absolute; width:30%; height:9px; top:-7px; left:35%;
+  background:linear-gradient(90deg,#9b752d,#f9d890,#9b752d); border-radius:4px 4px 1px 1px;
+}
+html.ny2027 .ny2027-ball:after {
+  content:""; position:absolute; bottom:calc(100% + 6px); left:50%; width:1px; height:var(--top);
+  background:#e9c777a0;
+}
+html.ny2027 .ny2027-ornaments .ny2027-ball:nth-child(1){--top:20px;--left:10px;--size:52px;--light:#cd5753;--dark:#792b33}
+html.ny2027 .ny2027-ornaments .ny2027-ball:nth-child(2){--top:51px;--left:60px;--size:34px;--light:#f5d276;--dark:#ad702c}
+html.ny2027 .ny2027-ornaments .ny2027-ball:nth-child(3){--top:14px;--left:105px;--size:24px;--light:#acd8b8;--dark:#558762}
+html.ny2027 .ny2027-strip {
+  min-height: 28px; padding: 3px 8px; border-width:0 0 1px;
+  border-radius:0; font-size:13px; letter-spacing:.015em;
+}
+html.ny2027 header { border-bottom-color:light-dark(#a78649,#d4b674); }
+html.ny2027 .les { box-shadow: 0 3px 14px #2a503010; border-color:light-dark(#a7c3a9,#65836a); }
+html.ny2027 .les .d { color:light-dark(#a43d3c,#ffaaa0); }
+html.ny2027 .les .go { color:light-dark(#1f6645,#b6e4b7); }
+@media(max-width:620px){
+  html.ny2027 .ny2027-home{ min-height:95px; margin-bottom:22px; }
+  html.ny2027 .ny2027-home .ny2027-ornaments{ width:65px; opacity:.63; }
+  html.ny2027 .ny2027-ornaments .ny2027-ball:nth-child(1){--left:1px;--size:30px}
+  html.ny2027 .ny2027-ornaments .ny2027-ball:nth-child(2){--left:26px;--size:20px}
+  html.ny2027 .ny2027-ornaments .ny2027-ball:nth-child(3){display:none}
+}
+@media print{
+ html.ny2027 .ny2027-banner{display:none!important}
+ html.ny2027 body{background-image:none!important}
+}
