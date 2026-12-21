@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лера — урок онлайн, 23 декабря</title>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lesson.css">
+<script src="lesson-data.js" defer></script>
+<script src="lesson.js" defer></script>
+</head>
+<body>
+<header>
+ <div class="hw">
+  <a class="home" href="../">← Clases online</a>
+  <div class="ht">
+   <div><h1>La familia, las relaciones y el carácter</h1><p>Урок 23 декабря · Лера · темы 1–2 · подготовка к ЕГЭ</p></div>
+   <div id="total" class="total" aria-live="polite">Интервью: 0/25 · тест: —/12</div>
+  </div>
+  <nav id="nav" aria-label="Разделы урока"></nav>
+ </div>
+</header>
+<main id="main"></main>
+<footer>
+ <span>Ответы сохраняются в этом браузере. Для проверки отправь их преподавателю.</span>
+ <button id="reset">Очистить все ответы</button>
+</footer>
+<div class="send">
+ <div id="sendbox" role="dialog" aria-label="Ответы для преподавателя" hidden>
+  <h3>Ответы для преподавателя</h3>
+  <p id="sendmsg" class="note" role="status">Скопируй текст и отправь преподавателю.</p>
+  <textarea id="sendtxt" readonly aria-label="Текст ответов" rows="10"></textarea>
+  <div class="bar"><button class="pri" id="copy2">Скопировать</button><button id="close-send">Закрыть</button></div>
+ </div>
+ <button class="pri" id="sendbtn">Скопировать ответы</button>
+</div>
+</body>
+</html>
