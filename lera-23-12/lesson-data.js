@@ -59,11 +59,11 @@ window.LESSON_DATA = {
       ],
       "audio": null,
       "clips": [
-        null,
-        null,
-        null,
-        null,
-        null
+        "audio/set2-q1.mp3",
+        "audio/set2-q2.mp3",
+        "audio/set2-q3.mp3",
+        "audio/set2-q4.mp3",
+        "audio/set2-q5.mp3"
       ]
     },
     {
