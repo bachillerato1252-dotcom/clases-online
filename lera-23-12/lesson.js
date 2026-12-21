@@ -16,7 +16,45 @@ const QZ = [
  {q:"Mi amiga y yo tenemos mucho ___ común.",a:["de","en","a"],ok:1,h:"tener mucho en común"},
  {q:"Después de una discusión, es bueno hacer las ___.",a:["peleas","paces","culpas"],ok:1,h:"hacer las paces"},
  {q:"El protagonista se enfrenta a una situación difícil sin miedo. Es ___ (смелый).",a:["terco","tímido","valiente"],ok:2,h:"valiente = смелый"},
- {q:"Cumple sus promesas y no revela tus secretos. Es una persona ___.",a:["fiable","egoísta","maleducada"],ok:0,h:"fiable = надёжный"}
+ {q:"Cumple sus promesas y no revela tus secretos. Es una persona ___.",a:["fiable","egoísta","maleducada"],ok:0,h:"fiable = надёжный"},
+ {"q":"Cuando era niña, mis primos y yo ___ en casa de mis abuelos todos los domingos.","a":["jugaremos","jugábamos","jugaríamos"],"ok":1,"h":"imperfecto para hábitos del pasado"},
+ {"q":"El sábado pasado mi padre y yo ___ la comida para toda la familia.","a":["prepararemos","preparamos","preparemos"],"ok":1,"h":"pretérito indefinido para una acción terminada"},
+ {"q":"Cuando llegué a casa, mis padres ya ___ la cena.","a":["habían preparado","prepararían","habrán preparado"],"ok":0,"h":"pluscuamperfecto: acción anterior a otra acción pasada"},
+ {"q":"Todavía no he ___ con mi amiga sobre el malentendido.","a":["hablé","hablar","hablado"],"ok":2,"h":"pretérito perfecto: haber + participio"},
+ {"q":"Mañana le ___ perdón a mi hermano.","a":["pediré","pedí","pidiera"],"ok":0,"h":"futuro simple de pedir"},
+ {"q":"Si mañana surge un conflicto, ___ con calma para resolverlo.","a":["hablé","hablaré","hablara"],"ok":1,"h":"si + presente de indicativo, futuro en la principal"},
+ {"q":"Te aconsejo que ___ a la otra persona antes de responder.","a":["escucharás","escuches","escuchas"],"ok":1,"h":"aconsejar que + subjuntivo"},
+ {"q":"Antes de que ___ la reunión, vamos a hablar con nuestros compañeros.","a":["empiece","empieza","empezará"],"ok":0,"h":"antes de que + subjuntivo"},
+ {"q":"Espero que pronto ___ las paces con tu amiga.","a":["harás","hiciste","hagas"],"ok":2,"h":"esperar que + subjuntivo"},
+ {"q":"Me alegro de que ya ___ el malentendido.","a":["resolverás","hayas resuelto","resolviste"],"ok":1,"h":"alegrarse de que + subjuntivo"},
+ {"q":"Me gustaría ___ más tiempo con mis familiares.","a":["paso","pase","pasar"],"ok":2,"h":"gustaría + infinitivo"},
+ {"q":"A mis compañeros ___ cuento mis novedades.","a":["les","le","las"],"ok":0,"h":"pronombre de complemento indirecto plural"},
+ {"q":"¿Has visto a tu hermano? Sí, ___ he visto esta mañana.","a":["los","lo","la"],"ok":1,"h":"complemento directo masculino singular"},
+ {"q":"¿Dónde están tus amigos? No ___ dónde están.","a":["sí","se","sé"],"ok":2,"h":"sé: primera persona del verbo saber"},
+ {"q":"Mi hermana y yo ___ muy distintas de carácter.","a":["es","somos","son"],"ok":1,"h":"ser: primera persona del plural"},
+ {"q":"Hoy mi amiga ___ preocupada porque tiene un problema.","a":["está","hay","son"],"ok":0,"h":"estar + estado de ánimo"},
+ {"q":"Mi primo es ___ paciente como mi abuelo.","a":["tanto","tanta","tan"],"ok":2,"h":"tan + adjetivo + como"},
+ {"q":"Mis amigas son muy ___ y siempre dicen la verdad.","a":["sincera","sinceras","sincero"],"ok":1,"h":"concordancia de género y número"},
+ {"q":"No estoy de acuerdo ___ esa opinión.","a":["con","en","a"],"ok":0,"h":"estar de acuerdo con"},
+ {"q":"Cuando reconozco que me he equivocado, suelo pedir ___.","a":["perdón","contacto","opinión"],"ok":0,"h":"pedir perdón"},
+ {"q":"Después de hablar tranquilamente, conseguimos llegar ___ un acuerdo.","a":["a","en","de"],"ok":0,"h":"llegar a un acuerdo"},
+ {"q":"Es importante escuchar a los demás y ponerse en su ___.","a":["acuerdo","promesa","lugar"],"ok":2,"h":"ponerse en el lugar de otra persona"},
+ {"q":"Aunque vive lejos, intento mantener el ___ con mi prima.","a":["carácter","conflicto","contacto"],"ok":2,"h":"mantener el contacto"},
+ {"q":"En casa repartimos las ___ domésticas entre todos.","a":["tareas","cualidades","opiniones"],"ok":0,"h":"repartir las tareas domésticas"},
+ {"q":"Las diferencias de opiniones entre jóvenes y mayores se pueden relacionar con la brecha ___.","a":["literaria","doméstica","generacional"],"ok":2,"h":"la brecha generacional"},
+ {"q":"Cuando tenemos opiniones opuestas, intentamos buscar un término ___.","a":["fiable","medio","mutuo"],"ok":1,"h":"buscar un término medio"},
+ {"q":"Mi compañero siempre cuenta chistes y tiene mucho sentido del ___.","a":["humor","respeto","perdón"],"ok":0,"h":"tener sentido del humor"},
+ {"q":"La paciencia y la generosidad son ___ de carácter.","a":["rasgos","paces","tareas"],"ok":0,"h":"rasgos de carácter"},
+ {"q":"María dice lo que realmente piensa y nunca miente. Es ___.","a":["sincera","egoísta","tímida"],"ok":0,"h":"sincera: искренняя"},
+ {"q":"A Julia le cuesta hablar con personas desconocidas porque es muy ___.","a":["egoísta","tímida","orgullosa"],"ok":1,"h":"tímida: застенчивая"},
+ {"q":"Aunque sabe que se equivoca, nunca cambia de opinión. Es muy ___.","a":["amable","terco","fiable"],"ok":1,"h":"terco: упрямый"},
+ {"q":"Reconoce sus limitaciones y no presume de sus éxitos. Es ___.","a":["orgulloso","maleducado","humilde"],"ok":2,"h":"humilde: скромный"},
+ {"q":"Solo piensa en sus propios intereses y no se preocupa por los demás. Es ___.","a":["generoso","egoísta","solidario"],"ok":1,"h":"egoísta: эгоист"},
+ {"q":"Le gusta imaginar mundos ideales y vive lleno de sueños. Es un ___.","a":["malentendido","soñador","pariente"],"ok":1,"h":"soñador: мечтатель"},
+ {"q":"Sabe esperar sin ponerse nerviosa. Es una persona ___.","a":["impaciente","paciente","terca"],"ok":1,"h":"paciente: терпеливая"},
+ {"q":"A lo largo de la novela, el carácter del protagonista cambia: el protagonista ___.","a":["evoluciona","reconcilia","reparte"],"ok":0,"h":"evolucionar: развиваться, меняться"},
+ {"q":"¿Con ___ sueles hablar cuando tienes un problema?","a":["quién","cuándo","quien"],"ok":0,"h":"quién: interrogativo con tilde"},
+ {"q":"¿Con ___ frecuencia visitas a tus abuelos?","a":["qué","que","quién"],"ok":0,"h":"qué: interrogativo con tilde"}
 ];
 const PH = [
  {id:"A",title:"Resolver los conflictos cara a cara o por mensajes",img:["a1","a2"],alt:["Два подростка обсуждают ситуацию за столом","Подросток пишет сообщение в телефоне"],
@@ -105,8 +143,8 @@ function renderPhotos(){
  return wrap("photos","6",html);
 }
 function renderTest(){
- let html=head("9","Mini-test · Gramática y léxico","12 заданий по темам 1–2 · один правильный вариант в каждом");
- html+=`<div class="card"><div class="tms">${timer(10*60,"Время на мини-тест")}</div><div class="quiz">${QZ.map((item,i)=>`<div class="row"><span class="i">${i+1}</span><div><label lang="es" for="test${i}">${esc(item.q)}</label><select id="test${i}" data-k="test${i}" aria-label="Мини-тест, вопрос ${i+1}"><option value="">Выбери вариант</option>${item.a.map((a,j)=>`<option value="${j}">${esc(a)}</option>`).join("")}</select><div class="fb" id="testfb${i}" role="status"></div></div></div>`).join("")}</div><div class="bar"><button class="pri" data-test="check">Проверить</button><button data-test="key">Ключ</button><span id="testscore" class="sc" aria-live="polite"></span></div></div>`;
+ let html=head("9","Mini-test · Gramática y léxico",`${QZ.length} заданий по темам 1–2 · один правильный вариант в каждом`);
+ html+=`<div class="card"><div class="tms">${timer(25*60,"Время на мини-тест")}</div><div class="quiz">${QZ.map((item,i)=>`<div class="row"><span class="i">${i+1}</span><div><label lang="es" for="test${i}">${esc(item.q)}</label><select id="test${i}" data-k="test${i}" aria-label="Мини-тест, вопрос ${i+1}"><option value="">Выбери вариант</option>${item.a.map((a,j)=>`<option value="${j}">${esc(a)}</option>`).join("")}</select><div class="fb" id="testfb${i}" role="status"></div></div></div>`).join("")}</div><div class="bar"><button class="pri" data-test="check">Проверить</button><button data-test="key">Ключ</button><span id="testscore" class="sc" aria-live="polite"></span></div></div>`;
  html+=`<div class="card"><h3>Итоги урока</h3><p>Запиши формы и выражения, которые нужно ещё раз повторить.</p>${area("reflection","Итоговая рефлексия",4,"Mi objetivo…")}</div>`;
  return wrap("test","9",html);
 }
@@ -141,7 +179,7 @@ function update(){
  const tr=D.translation.filter((_,i)=>st["tr"+(i+1)+"ok"]).length;$('#trscore').textContent=`${tr}/14`;
  const wc=words(val("letter"));$('#wordcount').textContent=`Слов: ${wc} · 100–140`;$('#wordcount').classList.toggle("ok",wc>=100&&wc<=140);
  const n=QZ.filter((q,i)=>val("test"+i)===String(q.ok)).length;
- $('#total').textContent=`Интервью: ${total}/25 · тест: ${st.testChecked?n:"—"}/12`;
+ $('#total').textContent=`Интервью: ${total}/25 · тест: ${st.testChecked?n:"—"}/${QZ.length}`;
 }
 function quizMark(reveal=false){
  let n=0;QZ.forEach((q,i)=>{
@@ -201,7 +239,7 @@ function report(){
    PH.forEach(pair=>{lines.push(pair.id+". "+pair.title);pair.parts.forEach((part,j)=>{const k="photo"+pair.id+j;lines.push(` ${part[0]}: ${val(k)||"—"}${val(k+"ok")?" ✓":""}`);});});
    lines.push("Проект: "+(val("photopair")||"—"),ORAL_CHECK.map((x,j)=>(val("finalphoto"+j)?"✓ ":"☐ ")+x).join("\n"),"Замечания: "+(val("photonote")||"—"),"Баллы К1–К3: "+[0,1,2].map(i=>val("photograde"+i)||"—").join(" / "));
   } else if(id==="test"){
-   const score=QZ.filter((q,i)=>val("test"+i)===String(q.ok)).length;lines.push(st.testChecked?`Результат: ${score}/12`:"Тест ещё не проверен");
+   const score=QZ.filter((q,i)=>val("test"+i)===String(q.ok)).length;lines.push(st.testChecked?`Результат: ${score}/${QZ.length}`:"Тест ещё не проверен");
    QZ.forEach((q,i)=>{const ans=val("test"+i);lines.push(` ${i+1}) ${ans===""?"—":q.a[Number(ans)]}${st.testChecked&&ans!==""?(ans===String(q.ok)?" ✓":" ✗"):""}`);});
    lines.push("Итоги: "+(val("reflection")||"—"));
   }lines.push("");
