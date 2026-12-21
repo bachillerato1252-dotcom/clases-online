@@ -94,7 +94,7 @@ function renderPhotos(){
  let html=head("6","Proyecto escolar — Tarea 4","Тренируем каждый аспект отдельно, затем собираем сообщение из 12–15 фраз");
  html+=`<div class="grid"><div class="tip"><b>К1 · 4 балла</b>Выбор фото, различие, преимущества, недостатки и обоснованное мнение.</div><div class="tip"><b>К2 · 3 балла</b>Обращение к другу, завершение, логика, связки.</div><div class="tip"><b>К3 · 3 балла</b>Точность лексики, грамматики и произношения.</div></div>`;
  PH.forEach(pair=>{
-  html+=`<div class="card"><h3 lang="es">Proyecto ${pair.id}. ${esc(pair.title)}</h3><div class="ph2">${pair.img.map((img,j)=>`<figure><div class="photo ${img}" role="img" aria-label="${esc(pair.alt[j])}"></div><figcaption>Foto ${j+1}</figcaption></figure>`).join("")}</div><div class="aspects">`;
+  html+=`<div class="card"><h3 lang="es">Proyecto ${pair.id}. ${esc(pair.title)}</h3><div class="ph2">${pair.img.map((img,j)=>`<figure><div class="photo ${img}" role="img" aria-label="${esc(pair.alt[j])}"></div></figure>`).join("")}</div><div class="aspects">`;
   pair.parts.forEach((part,j)=>{
    const k="photo"+pair.id+j;
    html+=`<div class="aspect"><h4 lang="es">${j+1}. ${esc(part[0])}</h4><p>${esc(part[1])}</p><p class="note" lang="es">${esc(part[2])}</p>${area(k,`Проект ${pair.id}, аспект ${j+1}`,2,"Ключевые слова или фразы")}${checkBox(k+"ok","Аспект раскрыт полностью")}<details><summary>Возможный вариант</summary><p lang="es">${esc(part[3])}</p></details></div>`;
