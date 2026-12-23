@@ -130,6 +130,7 @@ function renderLetter(){
 }
 function renderPhotos(){
  let html=head("6","Proyecto escolar — Tarea 4","Тренируем каждый аспект отдельно, затем собираем сообщение из 12–15 фраз");
+ html+=`<div class="card"><h3>Таймер устного ответа</h3><div class="tms">${timer(150,"Подготовка · 2 мин 30 сек")}${timer(180,"Ответ · 3 мин")}</div></div>`;
  html+=`<div class="grid"><div class="tip"><b>К1 · 4 балла</b>Выбор фото, различие, преимущества, недостатки и обоснованное мнение.</div><div class="tip"><b>К2 · 3 балла</b>Обращение к другу, завершение, логика, связки.</div><div class="tip"><b>К3 · 3 балла</b>Точность лексики, грамматики и произношения.</div></div>`;
  PH.forEach(pair=>{
   html+=`<div class="card"><h3 lang="es">Proyecto ${pair.id}. ${esc(pair.title)}</h3><div class="ph2">${pair.img.map((img,j)=>`<figure><div class="photo ${img}" role="img" aria-label="${esc(pair.alt[j])}"></div></figure>`).join("")}</div><div class="aspects">`;
@@ -139,7 +140,7 @@ function renderPhotos(){
   });
   html+='</div></div>';
  });
- html+=`<div class="card"><h3>Полный ответ — выбери проект A или B</h3><p class="note">12–15 фраз: обращение (1), выбор и контраст (4), преимущества (2), недостатки (2), мнение (2), завершение (1).</p><label>Мой проект <select data-k="photopair" aria-label="Выбранный проект"><option value="">Выбери</option><option value="A">A — Conflictos</option><option value="B">B — Carácter</option></select></label><div class="tms">${timer(150,"Подготовка")}${timer(180,"Ответ")}</div><div class="bar"><span class="note">Проверь после устного ответа:</span></div>${ORAL_CHECK.map((x,j)=>checkBox("finalphoto"+j,x)).join("")}${area("photonote","Ошибки в монологе",3,"Что нужно исправить?")}<div class="grid" style="margin-top:10px">${[4,3,3].map((m,j)=>`<label class="tip"><b>К${j+1} / ${m} (учитель)</b><select data-k="photograde${j}" aria-label="К${j+1} балл за проект"><option value="">Не оценено</option>${Array.from({length:m+1},(_,n)=>`<option value="${n}">${n}</option>`).join("")}</select></label>`).join("")}</div></div>`;
+ html+=`<div class="card"><h3>Полный ответ — выбери проект A или B</h3><p class="note">12–15 фраз: обращение (1), выбор и контраст (4), преимущества (2), недостатки (2), мнение (2), завершение (1).</p><label>Мой проект <select data-k="photopair" aria-label="Выбранный проект"><option value="">Выбери</option><option value="A">A — Conflictos</option><option value="B">B — Carácter</option></select></label><div class="bar"><span class="note">Проверь после устного ответа:</span></div>${ORAL_CHECK.map((x,j)=>checkBox("finalphoto"+j,x)).join("")}${area("photonote","Ошибки в монологе",3,"Что нужно исправить?")}<div class="grid" style="margin-top:10px">${[4,3,3].map((m,j)=>`<label class="tip"><b>К${j+1} / ${m} (учитель)</b><select data-k="photograde${j}" aria-label="К${j+1} балл за проект"><option value="">Не оценено</option>${Array.from({length:m+1},(_,n)=>`<option value="${n}">${n}</option>`).join("")}</select></label>`).join("")}</div></div>`;
  return wrap("photos","6",html);
 }
 function renderTest(){
