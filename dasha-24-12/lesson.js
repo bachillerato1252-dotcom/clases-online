@@ -2,7 +2,60 @@
 "use strict";
 const D=window.LESSON_DATA;
 const QZ=D.quiz;
-const TABS=[["reading","1","Чтение вслух"],["set1","2","Сет 1"],["letter","3","Вопросы к письму"],["set2","4","Сет 2"],["translation","5","Перевод"],["set3","6","Сет 3"],["photos","7","Сравнение фото"],["sets45","8","Сеты 4 и 5"],["test","9","Мини-тест"]];
+const MINI = [
+ {q:"Mi hermana y yo nos ___ muy bien.",a:["lleva","llevamos","llevo"],ok:1,h:"llevarse bien con alguien; sujeto nosotros"},
+ {q:"De pequeña solía ___ tiempo con mis abuelos.",a:["pasaba","paso","pasar"],ok:2,h:"soler + infinitivo"},
+ {q:"Ayer mi hermano y yo ___ las paces después de discutir.",a:["hicimos","hicieron","hizo"],ok:0,h:"hacer: nosotros, pretérito indefinido"},
+ {q:"Es importante que todos ___ con respeto.",a:["hablan","hablen","hablar"],ok:1,h:"es importante que + subjuntivo"},
+ {q:"Mañana, cuando ___ mi amiga, hablaremos.",a:["llegará","llegar","llegue"],ok:2,h:"cuando + presente de subjuntivo (futuro)"},
+ {q:"Si tuviera más tiempo, ___ el problema con calma.",a:["resolvería","resolviera","resolvió"],ok:0,h:"si + imperfecto de subjuntivo → condicional"},
+ {q:"Confío ___ ella porque es sincera.",a:["a","con","en"],ok:2,h:"confiar en alguien"},
+ {q:"Intento ponerme ___ su lugar.",a:["en","a","con"],ok:0,h:"ponerse en el lugar de alguien"},
+ {q:"Mi amiga y yo tenemos mucho ___ común.",a:["de","en","a"],ok:1,h:"tener mucho en común"},
+ {q:"Después de una discusión, es bueno hacer las ___.",a:["peleas","paces","culpas"],ok:1,h:"hacer las paces"},
+ {q:"El protagonista se enfrenta a una situación difícil sin miedo. Es ___ (смелый).",a:["terco","tímido","valiente"],ok:2,h:"valiente = смелый"},
+ {q:"Cumple sus promesas y no revela tus secretos. Es una persona ___.",a:["fiable","egoísta","maleducada"],ok:0,h:"fiable = надёжный"},
+ {"q":"Cuando era niña, mis primos y yo ___ en casa de mis abuelos todos los domingos.","a":["jugaremos","jugábamos","jugaríamos"],"ok":1,"h":"imperfecto para hábitos del pasado"},
+ {"q":"El sábado pasado mi padre y yo ___ la comida para toda la familia.","a":["prepararemos","preparamos","preparemos"],"ok":1,"h":"pretérito indefinido para una acción terminada"},
+ {"q":"Cuando llegué a casa, mis padres ya ___ la cena.","a":["habían preparado","prepararían","habrán preparado"],"ok":0,"h":"pluscuamperfecto: acción anterior a otra acción pasada"},
+ {"q":"Todavía no he ___ con mi amiga sobre el malentendido.","a":["hablé","hablar","hablado"],"ok":2,"h":"pretérito perfecto: haber + participio"},
+ {"q":"Mañana le ___ perdón a mi hermano.","a":["pediré","pedí","pidiera"],"ok":0,"h":"futuro simple de pedir"},
+ {"q":"Si mañana surge un conflicto, ___ con calma para resolverlo.","a":["hablé","hablaré","hablara"],"ok":1,"h":"si + presente de indicativo, futuro en la principal"},
+ {"q":"Te aconsejo que ___ a la otra persona antes de responder.","a":["escucharás","escuches","escuchas"],"ok":1,"h":"aconsejar que + subjuntivo"},
+ {"q":"Antes de que ___ la reunión, vamos a hablar con nuestros compañeros.","a":["empiece","empieza","empezará"],"ok":0,"h":"antes de que + subjuntivo"},
+ {"q":"Espero que pronto ___ las paces con tu amiga.","a":["harás","hiciste","hagas"],"ok":2,"h":"esperar que + subjuntivo"},
+ {"q":"Me alegro de que ya ___ el malentendido.","a":["resolverás","hayas resuelto","resolviste"],"ok":1,"h":"alegrarse de que + subjuntivo"},
+ {"q":"Me gustaría ___ más tiempo con mis familiares.","a":["paso","pase","pasar"],"ok":2,"h":"gustaría + infinitivo"},
+ {"q":"A mis compañeros ___ cuento mis novedades.","a":["les","le","las"],"ok":0,"h":"pronombre de complemento indirecto plural"},
+ {"q":"¿Has visto a tu hermano? Sí, ___ he visto esta mañana.","a":["los","lo","la"],"ok":1,"h":"complemento directo masculino singular"},
+ {"q":"¿Dónde están tus amigos? No ___ dónde están.","a":["sí","se","sé"],"ok":2,"h":"sé: primera persona del verbo saber"},
+ {"q":"Mi hermana y yo ___ muy distintas de carácter.","a":["es","somos","son"],"ok":1,"h":"ser: primera persona del plural"},
+ {"q":"Hoy mi amiga ___ preocupada porque tiene un problema.","a":["está","hay","son"],"ok":0,"h":"estar + estado de ánimo"},
+ {"q":"Mi primo es ___ paciente como mi abuelo.","a":["tanto","tanta","tan"],"ok":2,"h":"tan + adjetivo + como"},
+ {"q":"Mis amigas son muy ___ y siempre dicen la verdad.","a":["sincera","sinceras","sincero"],"ok":1,"h":"concordancia de género y número"},
+ {"q":"No estoy de acuerdo ___ esa opinión.","a":["con","en","a"],"ok":0,"h":"estar de acuerdo con"},
+ {"q":"Cuando reconozco que me he equivocado, suelo pedir ___.","a":["perdón","contacto","opinión"],"ok":0,"h":"pedir perdón"},
+ {"q":"Después de hablar tranquilamente, conseguimos llegar ___ un acuerdo.","a":["a","en","de"],"ok":0,"h":"llegar a un acuerdo"},
+ {"q":"Es importante escuchar a los demás y ponerse en su ___.","a":["acuerdo","promesa","lugar"],"ok":2,"h":"ponerse en el lugar de otra persona"},
+ {"q":"Aunque vive lejos, intento mantener el ___ con mi prima.","a":["carácter","conflicto","contacto"],"ok":2,"h":"mantener el contacto"},
+ {"q":"En casa repartimos las ___ domésticas entre todos.","a":["tareas","cualidades","opiniones"],"ok":0,"h":"repartir las tareas domésticas"},
+ {"q":"Las diferencias de opiniones entre jóvenes y mayores se pueden relacionar con la brecha ___.","a":["literaria","doméstica","generacional"],"ok":2,"h":"la brecha generacional"},
+ {"q":"Cuando tenemos opiniones opuestas, intentamos buscar un término ___.","a":["fiable","medio","mutuo"],"ok":1,"h":"buscar un término medio"},
+ {"q":"Mi compañero siempre cuenta chistes y tiene mucho sentido del ___.","a":["humor","respeto","perdón"],"ok":0,"h":"tener sentido del humor"},
+ {"q":"La paciencia y la generosidad son ___ de carácter.","a":["rasgos","paces","tareas"],"ok":0,"h":"rasgos de carácter"},
+ {"q":"María dice lo que realmente piensa y nunca miente. Es ___.","a":["sincera","egoísta","tímida"],"ok":0,"h":"sincera: искренняя"},
+ {"q":"A Julia le cuesta hablar con personas desconocidas porque es muy ___.","a":["egoísta","tímida","orgullosa"],"ok":1,"h":"tímida: застенчивая"},
+ {"q":"Aunque sabe que se equivoca, nunca cambia de opinión. Es muy ___.","a":["amable","terco","fiable"],"ok":1,"h":"terco: упрямый"},
+ {"q":"Reconoce sus limitaciones y no presume de sus éxitos. Es ___.","a":["orgulloso","maleducado","humilde"],"ok":2,"h":"humilde: скромный"},
+ {"q":"Solo piensa en sus propios intereses y no se preocupa por los demás. Es ___.","a":["generoso","egoísta","solidario"],"ok":1,"h":"egoísta: эгоист"},
+ {"q":"Le gusta imaginar mundos ideales y vive lleno de sueños. Es un ___.","a":["malentendido","soñador","pariente"],"ok":1,"h":"soñador: мечтатель"},
+ {"q":"Sabe esperar sin ponerse nerviosa. Es una persona ___.","a":["impaciente","paciente","terca"],"ok":1,"h":"paciente: терпеливая"},
+ {"q":"A lo largo de la novela, el carácter del protagonista cambia: el protagonista ___.","a":["evoluciona","reconcilia","reparte"],"ok":0,"h":"evolucionar: развиваться, меняться"},
+ {"q":"¿Con ___ sueles hablar cuando tienes un problema?","a":["quién","cuándo","quien"],"ok":0,"h":"quién: interrogativo con tilde"},
+ {"q":"¿Con ___ frecuencia visitas a tus abuelos?","a":["qué","que","quién"],"ok":0,"h":"qué: interrogativo con tilde"}
+];
+
+const TABS=[["reading","1","Чтение вслух"],["set1","2","Сет 1"],["letter","3","Вопросы к письму"],["set2","4","Сет 2"],["translation","5","Перевод"],["set3","6","Сет 3"],["photos","7","Сравнение фото"],["sets45","8","Сеты 4 и 5"],["test","9","Тест по чтению"],["mini","10","Мини-тест"]];
 const NS="clases-online:dasha-2026-12-24";
 let st={};try { const raw=JSON.parse(localStorage.getItem(NS)||"{}"); if(raw&&typeof raw==="object"&&!Array.isArray(raw))st=raw; }catch{}
 const save = () => {try{localStorage.setItem(NS,JSON.stringify(st));}catch{}};
@@ -71,11 +124,18 @@ function renderPhotos(){
  return wrap("photos","7",html);
 }
 function renderTest(){
- let html=head("9","Comprensión lectora · B2","Формат ЕГЭ · задания 12–18 · один правильный ответ из четырёх");
+ let html=head("9","Тест по чтению · B2","Формат ЕГЭ · задания 12–18 · один правильный ответ из четырёх");
  html+=`<div class="card"><p lang="es">Lee el texto y elige la opción correcta (1, 2, 3 o 4).</p><div class="reading" lang="es"><h3>${esc(D.testTitle)}</h3>${D.testText.split("\n\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div></div><div class="card"><h3>Tareas 12–18</h3><div class="quiz">${QZ.map((q,i)=>`<fieldset class="quizitem"><legend lang="es">${i+12}. ${esc(q.q)}</legend>${q.a.map((a,j)=>`<label class="quizoption" lang="es"><input type="radio" name="test${i}" data-k="test${i}" value="${j}"><span>${j+1}) ${esc(a)}</span></label>`).join("")}<div class="fb" id="testfb${i}" role="status"></div></fieldset>`).join("")}</div><div class="bar"><button class="pri" data-test="check">Проверить</button><button data-test="key">Ключ с объяснениями</button><span id="testscore" class="sc" aria-live="polite"></span></div></div><div class="card"><h3>Trabajo sobre los errores</h3>${area("reflection","Работа над ошибками",4,"Запиши, что нужно повторить…")}</div>`;
  return wrap("test","9",html);
 }
-main.innerHTML=[renderReading(),renderSet(1),renderLetter(),renderSet(2),renderTranslation(),renderSet(3),renderPhotos(),wrap("sets45","8",head("8","Entrevistas 4 y 5","10 вопросов · 40 секунд на каждый ответ")+renderSet(4,true)+renderSet(5,true)),renderTest()].join("");
+function renderMini(){
+ let html=head("10","Mini-test · Gramática y léxico",`${MINI.length} заданий по темам 1–2 · один правильный вариант в каждом`);
+ html+=`<div class="card"><div class="tms">${timer(25*60,"Время на мини-тест")}</div><div class="quiz">${MINI.map((item,i)=>`<div class="row"><span class="i">${i+1}</span><div><label lang="es" for="mini${i}">${esc(item.q)}</label><select id="mini${i}" data-k="mini${i}" aria-label="Мини-тест, вопрос ${i+1}"><option value="">Выбери вариант</option>${item.a.map((a,j)=>`<option value="${j}">${esc(a)}</option>`).join("")}</select><div class="fb" id="minifb${i}" role="status"></div></div></div>`).join("")}</div><div class="bar"><button class="pri" data-mini="check">Проверить</button><button data-mini="key">Ключ</button><span id="miniscore" class="sc" aria-live="polite"></span></div></div>`;
+ html+=`<div class="card"><h3>Итоги урока</h3><p>Запиши формы и выражения, которые нужно ещё раз повторить.</p>${area("miniReflection","Итоговая рефлексия",4,"Mi objetivo…")}</div>`;
+ return wrap("mini","10",html);
+}
+
+main.innerHTML=[renderReading(),renderSet(1),renderLetter(),renderSet(2),renderTranslation(),renderSet(3),renderPhotos(),wrap("sets45","8",head("8","Entrevistas 4 y 5","10 вопросов · 40 секунд на каждый ответ")+renderSet(4,true)+renderSet(5,true)),renderTest(),renderMini()].join("");
 let active="",lastText=null;
 function route(){
  const candidate=location.hash.slice(1),ok=TABS.some(t=>t[0]===candidate)?candidate:TABS[0][0];
@@ -106,7 +166,7 @@ function update(){
  const tr=D.translation.filter((_,i)=>st["tr"+(i+1)+"ok"]).length;$("#trscore").textContent=`${tr}/4`;
  const letterCount=D.letters.reduce((sum,_,i)=>sum+[0,1,2].filter(j=>String(val(`letter${i+1}q${j+1}`)).trim()).length,0);$("#lettercount").textContent=`${letterCount}/24`;
  const n=QZ.filter((q,i)=>val("test"+i)===String(q.ok)).length;
- $('#total').textContent=`Интервью: ${total}/25 · тест: ${st.testChecked?n:"—"}/${QZ.length}`;
+ $('#total').textContent=`Интервью: ${total}/25 · чтение: ${st.testChecked?n:"—"}/${QZ.length} · мини-тест: ${st.miniChecked?MINI.filter((q,i)=>val("mini"+i)===String(q.ok)).length:"—"}/${MINI.length}`;
 }
 function quizMark(reveal=false){
  let n=0;QZ.forEach((q,i)=>{
@@ -115,13 +175,22 @@ function quizMark(reveal=false){
   else{f.className=ok?"fb ok":"fb bad";f.textContent=ok?"✓ Верно":ans===""?"Не отвечено":"✗ Неверно. Перечитай текст и попробуй ещё раз";}
  });$('#testscore').textContent=`${n}/${QZ.length}`;st.testChecked=true;save();update();
 }
-function clearQuizFeedback(){st.testChecked=false;$$('.quiz .fb').forEach(el=>{el.textContent="";el.className="fb";});$('#testscore').textContent="";}
+function clearQuizFeedback(){st.testChecked=false;$('#test .quiz .fb').forEach(el=>{el.textContent="";el.className="fb";});$('#testscore').textContent="";}
+function miniMark(reveal=false){
+ let n=0;MINI.forEach((q,i)=>{
+  const ans=val("mini"+i),ok=ans===String(q.ok),f=$('#minifb'+i);if(ok)n++;
+  if(reveal){f.className=ok?"fb ok":"fb al";f.textContent=`Ключ: ${q.a[q.ok]} — ${q.h}`;}
+  else{f.className=ok?"fb ok":"fb bad";f.textContent=ok?"✓ Верно":ans===""?"Не отвечено":"✗ Проверь правило и попробуй ещё раз";}
+ });$('#miniscore').textContent=`${n}/${MINI.length}`;st.miniChecked=true;save();update();
+}
+function clearMiniFeedback(){st.miniChecked=false;$('#mini .quiz .fb').forEach(el=>{el.textContent="";el.className="fb";});$('#miniscore').textContent="";}
+
 document.addEventListener('input',e=>{
  const el=e.target,k=el.dataset?.k;if(!k||el.type==='checkbox'||el.type==='radio'||el.tagName==='SELECT')return;st[k]=el.value;save();update();
 });
 document.addEventListener('change',e=>{
  const el=e.target,k=el.dataset?.k;if(!k)return;st[k]=el.type==='checkbox'?el.checked:el.value;
- if(/^test\d+$/.test(k))clearQuizFeedback();save();update();
+ if(/^test\d+$/.test(k))clearQuizFeedback();if(/^mini\d+$/.test(k))clearMiniFeedback();save();update();
 });
 document.addEventListener("focusin",e=>{if(e.target.matches("textarea:not([readonly]),input[type=text]"))lastText=e.target;});
 document.addEventListener("pointerdown",e=>{if(e.target.closest("[data-accent]"))e.preventDefault();});
@@ -131,6 +200,7 @@ document.addEventListener("click",e=>{
   if(lastText){lastText.focus();const p=lastText.selectionStart??lastText.value.length,q=lastText.selectionEnd??p;lastText.setRangeText(a.dataset.accent,p,q,"end");lastText.dispatchEvent(new Event("input",{bubbles:true}));}return;
  }
  const b=e.target.closest("[data-test]");if(b)quizMark(b.dataset.test==="key");
+ const m=e.target.closest("[data-mini]");if(m)miniMark(m.dataset.mini==="key");
  if(e.target.closest("[data-export]"))openReport();
 });
 $$(".tm").forEach(box=>{
@@ -171,7 +241,7 @@ function report(){
    lines.push(st.testChecked?`Результат: ${score}/${QZ.length}`:"Тест ещё не проверен");
    QZ.forEach((q,i)=>{const ans=val("test"+i);lines.push(` ${i+12}) ${ans===""?"—":`${Number(ans)+1}) ${q.a[Number(ans)]}`}${st.testChecked&&ans!==""?(ans===String(q.ok)?" ✓":" ✗"):""}`);});
    lines.push("Работа над ошибками: "+(val("reflection")||"—"));
-  }lines.push("");
+  }else if(id==="mini"){lines.push(st.miniChecked?`Результат: ${MINI.filter((q,i)=>val("mini"+i)===String(q.ok)).length}/${MINI.length}`:"Тест ещё не проверен");MINI.forEach((q,i)=>{const a=val("mini"+i);lines.push(`${i+1}) ${q.q} — ${a===""?"—":q.a[Number(a)]}${st.miniChecked&&a!==""?(a===String(q.ok)?" ✓":" ✗"):""}`);});lines.push(val("miniReflection")||"");}lines.push("");
  });
  return lines.join("\n");
 }
@@ -180,6 +250,6 @@ async function copyReport(){
 }
 function openReport(){$('#sendbox').hidden=false;$('#sendtxt').value=report();copyReport();}
 $('#sendbtn').addEventListener("click",openReport);$('#copy2').addEventListener("click",copyReport);$('#close-send').addEventListener("click",()=>$('#sendbox').hidden=true);
-$('#reset').addEventListener("click",()=>{if(!confirm("Удалить все ответы только этого урока на этом устройстве?"))return;st={};save();restore();clearQuizFeedback();$$(".tm").forEach(t=>t.resetTimer());save();update();});
-restore();if(st.testChecked)quizMark(false);else update();route();
+$('#reset').addEventListener("click",()=>{if(!confirm("Удалить все ответы только этого урока на этом устройстве?"))return;st={};save();restore();clearQuizFeedback();clearMiniFeedback();$(".tm").forEach(t=>t.resetTimer());save();update();});
+restore();if(st.testChecked)quizMark(false);else update();if(st.miniChecked)miniMark(false);route();
 })();
