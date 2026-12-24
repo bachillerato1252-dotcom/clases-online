@@ -175,7 +175,7 @@ function quizMark(reveal=false){
   else{f.className=ok?"fb ok":"fb bad";f.textContent=ok?"✓ Верно":ans===""?"Не отвечено":"✗ Неверно. Перечитай текст и попробуй ещё раз";}
  });$('#testscore').textContent=`${n}/${QZ.length}`;st.testChecked=true;save();update();
 }
-function clearQuizFeedback(){st.testChecked=false;$('#test .quiz .fb').forEach(el=>{el.textContent="";el.className="fb";});$('#testscore').textContent="";}
+function clearQuizFeedback(){st.testChecked=false;$('#test .fb').forEach(el=>{el.textContent="";el.className="fb";});$('#testscore').textContent="";}
 function miniMark(reveal=false){
  let n=0;MINI.forEach((q,i)=>{
   const ans=val("mini"+i),ok=ans===String(q.ok),f=$('#minifb'+i);if(ok)n++;
@@ -183,7 +183,7 @@ function miniMark(reveal=false){
   else{f.className=ok?"fb ok":"fb bad";f.textContent=ok?"✓ Верно":ans===""?"Не отвечено":"✗ Проверь правило и попробуй ещё раз";}
  });$('#miniscore').textContent=`${n}/${MINI.length}`;st.miniChecked=true;save();update();
 }
-function clearMiniFeedback(){st.miniChecked=false;$('#mini .quiz .fb').forEach(el=>{el.textContent="";el.className="fb";});$('#miniscore').textContent="";}
+function clearMiniFeedback(){st.miniChecked=false;$('#mini .fb').forEach(el=>{el.textContent="";el.className="fb";});$('#miniscore').textContent="";}
 
 document.addEventListener('input',e=>{
  const el=e.target,k=el.dataset?.k;if(!k||el.type==='checkbox'||el.type==='radio'||el.tagName==='SELECT')return;st[k]=el.value;save();update();
