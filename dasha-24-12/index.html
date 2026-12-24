@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Даша — урок онлайн, 24 декабря</title>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lesson.css">
+<style>
+.reading{font-size:18px;line-height:1.75;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:17px 20px}
+.reading p:last-child{margin-bottom:0}
+.letter-answers input{width:100%}
+.photo-grid{aspect-ratio:1.5;background-image:url('photos.jpg');background-size:200% 300%;background-repeat:no-repeat}
+.quizitem{border:none;border-bottom:1px dashed var(--line);margin:0 0 16px;padding:0 0 14px;min-width:0}
+.quizitem legend{font-weight:600;font-size:17px;margin-bottom:8px;max-width:100%}
+.quizoption{display:flex;align-items:flex-start;gap:12px;padding:7px 8px;cursor:pointer;border-radius:10px}
+.quizoption:hover{background:var(--bg)}
+.quizoption input{accent-color:var(--acc);width:20px;height:20px;flex:none;margin-top:3px}
+@media(max-width:640px){.reading{padding:12px;font-size:17px}.ph2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<script src="lesson-data.js?v=1" defer></script>
+<script src="lesson.js?v=1" defer></script>
+<!-- Temporary holiday theme, through 11 January 2027 -->
+<link rel="stylesheet" href="../holiday-2027.css">
+<script src="../holiday-2027.js" defer></script>
+</head>
+<body>
+<header>
+ <div class="hw">
+  <a class="home" href="../">← Clases online</a>
+  <div class="ht">
+   <div><h1>Soy estupenda, sin condiciones</h1><p>Урок 24 декабря 2026 · Даша · подготовка к ЕГЭ · B2</p></div>
+   <div id="total" class="total" aria-live="polite">Интервью: 0/25 · тест: —/7</div>
+  </div>
+  <nav id="nav" aria-label="Разделы урока"></nav>
+ </div>
+</header>
+<main id="main"></main>
+<footer>
+ <span>Ответы сохраняются в этом браузере. Для проверки отправь их преподавателю.</span>
+ <button id="reset">Очистить все ответы</button>
+</footer>
+<div class="send">
+ <div id="sendbox" role="dialog" aria-label="Ответы для преподавателя" hidden>
+  <h3>Ответы для преподавателя</h3>
+  <p id="sendmsg" class="note" role="status">Скопируй текст и отправь преподавателю.</p>
+  <textarea id="sendtxt" readonly aria-label="Текст ответов" rows="10"></textarea>
+  <div class="bar"><button class="pri" id="copy2">Скопировать</button><button id="close-send">Закрыть</button></div>
+ </div>
+ <button class="pri" id="sendbtn">Скопировать ответы</button>
+</div>
+</body>
+</html>
